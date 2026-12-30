@@ -1,0 +1,259 @@
+{
+  "version": "0.2.1",
+  "coordinates": "approximate screenshot pixels",
+  "captures": [
+    {
+      "file": "pet021-1.png",
+      "id": "lyt/pat.arc#pat_guide",
+      "xywh": [
+        24,
+        90,
+        350,
+        123
+      ],
+      "frame": 70410
+    },
+    {
+      "file": "pet021-6.png",
+      "id": "Content after petting",
+      "xywh": [
+        48,
+        244,
+        308,
+        230
+      ],
+      "frame": 72402
+    },
+    {
+      "file": "pet021-10.png",
+      "id": "lyt/main_menu.arc#btn_mission",
+      "xywh": [
+        52,
+        248,
+        54,
+        52
+      ],
+      "frame": 74236
+    },
+    {
+      "file": "pet021-17.png",
+      "id": "Saved",
+      "xywh": [
+        47,
+        243,
+        308,
+        230
+      ],
+      "frame": 76017
+    },
+    {
+      "file": "reload021-4.png",
+      "id": "Home after Continue",
+      "xywh": [
+        40,
+        240,
+        320,
+        240
+      ],
+      "frame": 2334
+    },
+    {
+      "file": "reload021-6.png",
+      "id": "Hello Again!",
+      "xywh": [
+        0,
+        0,
+        400,
+        240
+      ],
+      "frame": 3055
+    },
+    {
+      "file": "reload021-1.png",
+      "id": "lyt/title.arc#title_00",
+      "xywh": [
+        88,
+        20,
+        226,
+        47
+      ],
+      "frame": 1270
+    },
+    {
+      "file": "reload021-2.png",
+      "id": "lyt/title.arc#title",
+      "xywh": [
+        88,
+        20,
+        226,
+        47
+      ],
+      "frame": 1422
+    },
+    {
+      "file": "reload021-30.png",
+      "id": "Garden name confirmation",
+      "xywh": [
+        56,
+        295,
+        292,
+        123
+      ],
+      "frame": 12989
+    },
+    {
+      "file": "reload021-61.png",
+      "id": "lyt/family_level_up.arc#family_lv_up",
+      "xywh": [
+        26,
+        12,
+        346,
+        82
+      ],
+      "frame": 25575
+    },
+    {
+      "file": "reload021-63.png",
+      "id": "systemtext.bin#437",
+      "xywh": [
+        47,
+        246,
+        304,
+        194
+      ],
+      "frame": 26387
+    },
+    {
+      "file": "reload021-66.png",
+      "id": "binary/mg_guide.bin#6",
+      "xywh": [
+        40,
+        375,
+        320,
+        78
+      ],
+      "frame": 27605
+    },
+    {
+      "file": "reload021-70.png",
+      "id": "lyt/eat_food.arc#eat_food_bg",
+      "xywh": [
+        66,
+        279,
+        269,
+        190
+      ],
+      "frame": 29229
+    },
+    {
+      "file": "reload021-76.png",
+      "id": "systemtext.bin#439",
+      "xywh": [
+        48,
+        240,
+        305,
+        209
+      ],
+      "frame": 31665
+    },
+    {
+      "file": "reload021-85.png",
+      "id": "Teach a phrase after the meal",
+      "xywh": [
+        55,
+        303,
+        289,
+        108
+      ],
+      "frame": 35379
+    },
+    {
+      "file": "reload021-111.png",
+      "id": "script/minutehand/minutehand0301.bin#44",
+      "xywh": [
+        40,
+        197,
+        318,
+        42
+      ],
+      "frame": 46195
+    },
+    {
+      "file": "reload021-112.png",
+      "id": "script/minutehand/minutehand0301.bin#45.0",
+      "xywh": [
+        55,
+        300,
+        293,
+        121
+      ],
+      "frame": 46611
+    },
+    {
+      "file": "reload021-113.png",
+      "id": "script/minutehand/minutehand0301.bin#47",
+      "xywh": [
+        40,
+        197,
+        318,
+        42
+      ],
+      "frame": 47027
+    },
+    {
+      "file": "reload021-117.png",
+      "id": "script/minutehand/minutehand0301.bin#57.0",
+      "xywh": [
+        56,
+        275,
+        287,
+        180
+      ],
+      "frame": 48691
+    },
+    {
+      "file": "reload021-122.png",
+      "id": "script/minutehand/minutehand0301.bin#63",
+      "xywh": [
+        40,
+        197,
+        318,
+        42
+      ],
+      "frame": 50771
+    },
+    {
+      "file": "reload021-127.png",
+      "id": "binary/topic_table_00.bin#2,70,292",
+      "xywh": [
+        40,
+        298,
+        317,
+        141
+      ],
+      "frame": 52851
+    },
+    {
+      "file": "reload021-128.png",
+      "id": "Cat Chat - After Meals",
+      "xywh": [
+        40,
+        198,
+        318,
+        42
+      ],
+      "frame": 53267
+    },
+    {
+      "file": "reload021-136.png",
+      "id": "Repeat the word taught",
+      "xywh": [
+        40,
+        198,
+        318,
+        42
+      ],
+      "frame": 56595
+    }
+  ]
+}

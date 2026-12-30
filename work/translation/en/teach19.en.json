@@ -1,0 +1,21 @@
+{
+  "4.0": "Cool",
+  "4.1": "Cute",
+  "4.2": "Funny",
+  "7": "{rstr} is cool!",
+  "13": "{rstr} is cute!",
+  "19": "{rstr} is funny!",
+  "30.1": "{rstr}",
+  "30.0": "{rept1b}",
+  "3": "Family! What's {rstr}\nlike?",
+  "9": "{rstr} might melt\nmy heart {icon8613}",
+  "15": "I'd love to meet {rstr} {icon8613}",
+  "21": "Even the name {rstr}\nsounds funny!",
+  "27": "You told me about\n{rept1b} in your family.",
+  "29": "Who do you go out with more?",
+  "33": "You go out with {rept1b}\na lot!",
+  "35": "{rept04} wants to come\nalong too ♪",
+  "41": "{rept04} wants to come\nalong too ♪",
+  "39": "You go out with {rstr}\na lot!",
+  "45": "{rstr}! I'll remember!"
+}

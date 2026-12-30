@@ -1,0 +1,18 @@
+{
+  "8.0": "{repte0}",
+  "8.1": "{reptdf}",
+  "4": "{rept00}, please tell me.",
+  "5": "{rept00}, you shop at\n{rept78}, right?",
+  "6": "What sort of things\ndoes {rept78} sell most?",
+  "7": "More {repte0}\nor more {reptdf}?",
+  "10": "Oh, they have lots of\n{repte0} things.",
+  "11": "Good to know! ♪ With so\nmuch {repte0} stuff...",
+  "12": "We might find a match for\nour {rept8c}! ♪",
+  "15": "Oh, they have lots of\n{reptdf} things.",
+  "16": "Good to know! ♪ With so\nmuch {reptdf} stuff...",
+  "17": "We might find a match for\nour {rept8b}! ♪",
+  "20": "Hee hee! {rept00},\nyour fave, {rept78}...",
+  "21": "must have lots of\npawsome things!",
+  "22": "I can't wait to go! ♪",
+  "23": "You told me about\n{rept78}! {reptba}!"
+}

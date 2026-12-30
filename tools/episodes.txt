@@ -1,0 +1,72 @@
+advance 1270
+tap A
+advance 150
+press A 6
+advance 550
+shot
+press A 6
+advance 350
+shot
+touch 160 45 5
+advance 300
+shot
+press A 6
+advance 410
+shot
+press A 6
+advance 410
+shot
+press A 6
+advance 410
+shot
+press A 6
+advance 410
+shot
+press A 6
+advance 410
+shot
+press A 6
+advance 410
+shot
+press A 6
+advance 410
+shot
+press A 6
+advance 410
+shot
+press A 6
+advance 410
+shot
+press A 6
+advance 410
+shot
+press A 6
+advance 410
+shot
+press A 6
+advance 410
+shot
+press A 6
+advance 410
+shot
+press A 6
+advance 410
+shot
+press A 6
+advance 410
+shot
+press A 6
+advance 410
+shot
+press A 6
+advance 410
+shot
+press A 6
+advance 410
+shot
+press A 6
+advance 410
+shot
+press A 6
+advance 410
+shot

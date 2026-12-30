@@ -1,0 +1,19 @@
+{
+  "4.0": "Cool",
+  "4.1": "Cute",
+  "4.2": "Funny",
+  "7": "{rstr} is cool!",
+  "13": "{rstr} is cute!",
+  "19": "{rstr} is funny!",
+  "30.1": "{rstr}",
+  "30.0": "{rept0b}",
+  "36": "Got it! I'll remember\n{rstr}!",
+  "3": "{rstr} does comedy?\nWhat's that person like?",
+  "9": "So cool! I'd love to meet\n{rstr} {icon8613}",
+  "15": "So cute! I'd love to meet\n{rstr} {icon8613}",
+  "21": "I'd love to hear a joke\nfrom {rstr} ♪",
+  "27": "You told me about the\ncomedian {rept0b}.",
+  "29": "Who's funnier?",
+  "33": "Got it! I'll remember\n{rept0b}!",
+  "40": "I'll remember {rstr}!"
+}

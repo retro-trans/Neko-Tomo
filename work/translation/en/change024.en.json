@@ -1,0 +1,23 @@
+{
+  "11.0": "It's true!",
+  "11.1": "It sounds made up.",
+  "11.2": "I want to try!",
+  "46": "You cleared up that rumor!\n{reptba}!",
+  "48": "That was a big help!",
+  "4": "On a walk in {rept71},\nI heard...",
+  "8": "Play {rept85} and do\nthe {rstr} dance...",
+  "16": "Play {rept85} and do\nthe {rstr} dance...",
+  "29": "Play {rept85} and do\nthe {rstr} dance...",
+  "10": "Will you get better at\n{rst2}?",
+  "14": "So it's true!",
+  "18": "You'll get better at\n{rst2}!",
+  "20": "Do {rstr} moves\nhelp with {rst2}?",
+  "22": "{rept04} will try it too.",
+  "26": "Sounds fishy? {rept03}\nthought so too.",
+  "30": "It might be {reptb0}...",
+  "31": "but I doubt you'd get\nbetter at {rst2}.",
+  "36": "You love a challenge,\n{rept00}!",
+  "38": "{rept00}, you want to\nmaster {rst2}!",
+  "40": "Then {rept03} will yell\n'{repta3}'!",
+  "42": "We'll do {rstr}\nand cheer '{repta3}'!"
+}

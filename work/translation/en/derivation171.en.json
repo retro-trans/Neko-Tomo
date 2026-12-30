@@ -1,0 +1,16 @@
+{
+  "4": "{rept00}, {rept3f}\nmakes you happy, right?",
+  "5": "{rept00}, would you give\nothers {rept3f}?",
+  "6.0": "I'd like to",
+  "6.1": "I'd rather not",
+  "6.2": "It depends on the person.",
+  "9": "You'd like to give\nothers {rept3f}!",
+  "10": "Sharing what makes you\nhappy! How {reptac}!",
+  "14": "Oh, you'd rather not\ngive {rept3f} yourself.",
+  "15": "It makes you happy, but\ngiving is different.",
+  "19": "Oh! Giving {rept3f}\ndepends on who it is!",
+  "20": "I see. Maybe not\nfor {rept91}...",
+  "21": "but you'd give {rept11}\n{rept3f}!",
+  "25": "{rept04} would give\n{rept00} {rept3f}.",
+  "26": "May I give you\n{rept3f} sometime?"
+}

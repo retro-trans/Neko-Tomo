@@ -1,0 +1,19 @@
+{
+  "10.1": "What's up?",
+  "4": "{rept00}, listen to this.",
+  "5": "{rept03} bought a toy.\nSqueeze the pump and...",
+  "7": "Boing! A {rstr} prank\ntoy jumps up!",
+  "8": "Make {rstr} jump out\nof hiding! Boing!",
+  "9": "I tried to give {rept04}\na scare, but...",
+  "10.0": "Didn't work?",
+  "10.2": "Did it break?",
+  "13": "Ugh... Good guess,\n{rept00}! Bingo!",
+  "17": "You can probably guess...\nIt flopped!",
+  "21": "It didn't break, but\nthe prank flopped!",
+  "25": "No, I didn't step on the\npump and scare myself!",
+  "26": "I made it jump right\nin front of {rept04}!",
+  "27": "\"Eek! {rstr}!\nHow {reptdf}!\"",
+  "28": "The toy got a hug!\nNo scare at all...",
+  "29": "Oh well. As long as\n{rept04}'s happy.",
+  "30": "{reptba} for listening!\n{reptc0}!"
+}

@@ -1,0 +1,20 @@
+{
+  "6.0": "Cool",
+  "6.1": "Cute",
+  "6.2": "Funny",
+  "33.1": "{rstr}",
+  "33.0": "{rept0e}",
+  "5": "A human character! What's\n{rstr} like?",
+  "9": "{rstr} is a cool\ncharacter!",
+  "11": "If {rept00} says so,\nthey must be really cool!",
+  "15": "{rstr} is a cute\ncharacter!",
+  "17": "If {rept00} says so,\nthey must be really cute!",
+  "21": "{rstr} is a funny\ncharacter!",
+  "23": "If {rept00} says so,\nthey must be so funny!",
+  "29": "As for human characters...",
+  "30": "You told me about {rept0e}.",
+  "32": "Which is your favorite?",
+  "36": "{rept0e} is your favorite!\nI'll remember!",
+  "39": "I'll remember your favorite,\n{rstr}!",
+  "43": "{rstr} and Team {rept04}\nwill be pals ♪"
+}

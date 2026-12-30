@@ -1,0 +1,418 @@
+{
+  "version": "0.2.0",
+  "coordinates": "approximate screenshot pixels",
+  "captures": [
+    {
+      "file": "verify020-2.png",
+      "id": "Continue",
+      "xywh": [
+        126,
+        331,
+        148,
+        44
+      ]
+    },
+    {
+      "file": "verify020-4.png",
+      "id": "Home",
+      "xywh": [
+        40,
+        240,
+        320,
+        240
+      ]
+    },
+    {
+      "file": "verify020-6.png",
+      "id": "Save",
+      "xywh": [
+        105,
+        379,
+        188,
+        41
+      ]
+    },
+    {
+      "file": "save020-17.png",
+      "id": "Saved",
+      "xywh": [
+        143,
+        385,
+        96,
+        40
+      ]
+    },
+    {
+      "file": "story020-11.png",
+      "id": "hourhand3#42",
+      "xywh": [
+        40,
+        197,
+        305,
+        42
+      ]
+    },
+    {
+      "file": "story020-17.png",
+      "id": "hourhand3#64",
+      "xywh": [
+        60,
+        309,
+        275,
+        103
+      ]
+    },
+    {
+      "file": "story020-20.png",
+      "id": "hourhand3#81",
+      "xywh": [
+        40,
+        197,
+        305,
+        42
+      ]
+    },
+    {
+      "file": "guides020-20.png",
+      "id": "hourhand3#81 suffix correction",
+      "xywh": [
+        40,
+        197,
+        305,
+        42
+      ]
+    },
+    {
+      "file": "later020-25.png",
+      "id": "script/hourhand/hourhand3.bin#107",
+      "xywh": [
+        40,
+        197,
+        305,
+        42
+      ]
+    },
+    {
+      "file": "later020-27.png",
+      "id": "script/hourhand/hourhand3.bin#117",
+      "xywh": [
+        40,
+        197,
+        305,
+        42
+      ]
+    },
+    {
+      "file": "later020-30.png",
+      "id": "script/hourhand/hourhand3.bin#121",
+      "xywh": [
+        40,
+        197,
+        305,
+        42
+      ]
+    },
+    {
+      "file": "later020-35.png",
+      "id": "script/hourhand/hourhand3.bin#143",
+      "xywh": [
+        40,
+        197,
+        305,
+        42
+      ]
+    },
+    {
+      "file": "later020-38.png",
+      "id": "script/hourhand/hourhand3.bin#156",
+      "xywh": [
+        40,
+        197,
+        305,
+        42
+      ]
+    },
+    {
+      "file": "later020-51.png",
+      "id": "script/hourhand/hourhand3.bin#216",
+      "xywh": [
+        40,
+        197,
+        305,
+        42
+      ]
+    },
+    {
+      "file": "later020-54.png",
+      "id": "script/hourhand/hourhand3.bin#227",
+      "xywh": [
+        40,
+        197,
+        305,
+        42
+      ]
+    },
+    {
+      "file": "meal020-59.png",
+      "id": "Family Level Up"
+    },
+    {
+      "file": "meal020-61.png",
+      "id": "Kitty Rice"
+    },
+    {
+      "file": "meal020-64.png",
+      "id": "Cooking"
+    },
+    {
+      "file": "meal020-68.png",
+      "id": "Serve"
+    },
+    {
+      "file": "meal020-74.png",
+      "id": "Feeding caution"
+    },
+    {
+      "file": "meal020-78.png",
+      "id": "Names"
+    },
+    {
+      "file": "meal020-83.png",
+      "id": "Meal choices"
+    },
+    {
+      "file": "meal020-109.png",
+      "id": "After meal"
+    },
+    {
+      "file": "catSave020-17.png",
+      "id": "Game saved",
+      "xywh": [
+        100,
+        320,
+        200,
+        80
+      ]
+    },
+    {
+      "file": "catMeal020-51.png",
+      "id": "script/hourhand/hourhand3.bin#216",
+      "xywh": [
+        40,
+        197,
+        305,
+        42
+      ]
+    },
+    {
+      "file": "catMeal020-64.png",
+      "id": "Button prompt",
+      "xywh": [
+        48,
+        373,
+        230,
+        33
+      ]
+    },
+    {
+      "file": "catMeal020-83.png",
+      "id": "Teach a phrase",
+      "xywh": [
+        40,
+        197,
+        305,
+        42
+      ]
+    },
+    {
+      "file": "catMeal020-109.png",
+      "id": "script/minutehand/minutehand0301.bin#44",
+      "xywh": [
+        40,
+        197,
+        305,
+        42
+      ]
+    },
+    {
+      "file": "home020-1.png",
+      "id": "lyt/title.arc#title_00",
+      "xywh": [
+        88,
+        20,
+        226,
+        47
+      ]
+    },
+    {
+      "file": "home020-2.png",
+      "id": "lyt/title.arc#title",
+      "xywh": [
+        88,
+        20,
+        226,
+        47
+      ]
+    },
+    {
+      "file": "home020-30.png",
+      "id": "Garden name confirmation",
+      "xywh": [
+        56,
+        295,
+        292,
+        123
+      ]
+    },
+    {
+      "file": "home020-61.png",
+      "id": "lyt/family_level_up.arc#family_lv_up",
+      "xywh": [
+        26,
+        12,
+        346,
+        82
+      ]
+    },
+    {
+      "file": "home020-63.png",
+      "id": "systemtext.bin#437",
+      "xywh": [
+        47,
+        246,
+        304,
+        194
+      ]
+    },
+    {
+      "file": "home020-66.png",
+      "id": "binary/mg_guide.bin#6",
+      "xywh": [
+        40,
+        375,
+        320,
+        78
+      ]
+    },
+    {
+      "file": "home020-70.png",
+      "id": "lyt/eat_food.arc#eat_food_bg",
+      "xywh": [
+        66,
+        279,
+        269,
+        190
+      ]
+    },
+    {
+      "file": "home020-76.png",
+      "id": "systemtext.bin#439",
+      "xywh": [
+        48,
+        240,
+        305,
+        209
+      ]
+    },
+    {
+      "file": "home020-85.png",
+      "id": "Teach a phrase after the meal",
+      "xywh": [
+        55,
+        303,
+        289,
+        108
+      ]
+    },
+    {
+      "file": "home020-111.png",
+      "id": "script/minutehand/minutehand0301.bin#44",
+      "xywh": [
+        40,
+        197,
+        318,
+        42
+      ]
+    },
+    {
+      "file": "home020-112.png",
+      "id": "script/minutehand/minutehand0301.bin#45.0",
+      "xywh": [
+        55,
+        300,
+        293,
+        121
+      ]
+    },
+    {
+      "file": "home020-113.png",
+      "id": "script/minutehand/minutehand0301.bin#47",
+      "xywh": [
+        40,
+        197,
+        318,
+        42
+      ]
+    },
+    {
+      "file": "home020-117.png",
+      "id": "script/minutehand/minutehand0301.bin#57.0",
+      "xywh": [
+        56,
+        275,
+        287,
+        180
+      ]
+    },
+    {
+      "file": "home020-122.png",
+      "id": "script/minutehand/minutehand0301.bin#63",
+      "xywh": [
+        40,
+        197,
+        318,
+        42
+      ]
+    },
+    {
+      "file": "home020-127.png",
+      "id": "Before correction of 16-character topic limit",
+      "xywh": [
+        40,
+        298,
+        317,
+        141
+      ]
+    },
+    {
+      "file": "topics020-127.png",
+      "id": "binary/topic_table_00.bin#2,70,292",
+      "xywh": [
+        40,
+        298,
+        317,
+        141
+      ]
+    },
+    {
+      "file": "topics020-128.png",
+      "id": "Cat Chat - Say Thanks!",
+      "xywh": [
+        40,
+        198,
+        318,
+        42
+      ]
+    },
+    {
+      "file": "topics020-136.png",
+      "id": "Repeat the word taught",
+      "xywh": [
+        40,
+        198,
+        318,
+        42
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "3": "{rept00}, how often\ndo you watch {rstr}?",
+  "4.0": "Often",
+  "9": "{rept04} and pals would\nlove to see it, too!",
+  "15": "{rept04} and pals would\nlove to see it, too!",
+  "29": "Which do you like better,\n{rept00}?",
+  "30.1": "{rstr}",
+  "36": "Oh, I see! I'll remember\nthe name {rstr}!",
+  "40": "I'll remember the name\n{rstr}!",
+  "30.0": "{rept5e}",
+  "4.1": "Sometimes",
+  "4.2": "Hardly ever",
+  "13": "So {rept00} sometimes\nwatches {rstr}.",
+  "19": "{rept00} hardly ever\nwatches {rstr}!",
+  "7": "You often watch {rstr}!",
+  "21": "{rept04} is curious\nabout {rstr}!",
+  "27": "I remember you watch\n{rept5e}!",
+  "33": "Okay! I'll remember\nthe name {rept5e}!"
+}

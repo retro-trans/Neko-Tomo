@@ -1,0 +1,19 @@
+{
+  "11.2": "I'm not sure.",
+  "11.0": "Yes, {rept1a}!",
+  "5": "That person you know,\n{rept00}...",
+  "6": "{rept1a} is clumsy, right?",
+  "7": "Today, as I walked past\n{rept77}...",
+  "9": "I saw someone drop their\n{rstr} and panic.",
+  "10": "Too far to tell...\nWas that {rept1a}?",
+  "11.1": "Probably not.",
+  "14": "Right! So clumsy...",
+  "15": "I thought it was {rept1a}!",
+  "20": "Oh, no? That slip with\n{rstr}...",
+  "21": "It reminded me of {rept1a},\nbut maybe not.",
+  "25": "True, I couldn't tell\nfrom that far away.",
+  "26": "If I made a silly mistake...",
+  "27": "I'd be just as clumsy\nas {rept1a}.",
+  "31": "Next time {rept1a}\ndrops something...",
+  "32": "{rept04} wants to help\npick it up."
+}

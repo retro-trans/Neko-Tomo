@@ -1,0 +1,22 @@
+{
+  "21": "{rept00}, {reptba}!",
+  "5": "{rept00}, {reptba} for\nthe TV console!",
+  "6": "{rept03} keeps playing\ntoo long...",
+  "7": "How do I stop playing\nafter an hour?",
+  "8.0": "Set a timer.",
+  "8.1": "Ask {rept04}.",
+  "8.2": "Play all you like.",
+  "8.3": "Just make yourself stop.",
+  "10": "Oh! Set a timer to tell\nme when to stop!",
+  "11": "A loud one might startle\nme into stopping!",
+  "14": "Ask {rept04}! Great idea!",
+  "15": "{rept04} would say,\n'Time to stop, please!'...",
+  "16": "Right in my ear\ntill I stopped!",
+  "19": "What?! I don't need\na break after an hour?",
+  "20": "I stop when I'm tired.\nMaybe that's enough...",
+  "24": "True... If {rept03}\nstarts the game...",
+  "25": "It's up to {rept03}\nto stop it...",
+  "26": "Okay! I'll do my best\nto stop on my own!",
+  "29": "{rept03} could play\nall day, so...",
+  "30": "Remind me now and then\nto stop, {rept00}!"
+}

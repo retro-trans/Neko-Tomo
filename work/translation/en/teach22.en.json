@@ -1,0 +1,15 @@
+{
+  "4.0": "Cool",
+  "4.1": "Cute",
+  "4.2": "Funny",
+  "7": "{rstr} is cool!",
+  "13": "{rstr} is cute!",
+  "19": "{rstr} is funny!",
+  "32": "If I meet {rstr},\nI'll be friendly ♪",
+  "3": "You know {rstr}?\nWhat's that person like?",
+  "9": "I see... I'll remember!",
+  "15": "I see... I'll remember!",
+  "21": "I see... I'll remember!",
+  "27": "You told me you know\n{rept15}.",
+  "28": "I'll remember {rstr}\nand {rept15}!"
+}

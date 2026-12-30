@@ -1,0 +1,16 @@
+{
+  "29.0": "I'll tell you",
+  "29.1": "I won't tell",
+  "9": "{636f6c31553819ff}What do you say\nwhen you're sleepy?",
+  "13": "{636f6c31553819ff}{rept00}...",
+  "14": "{636f6c31553819ff}A funny noise kept me up\nlast night...",
+  "16.0": "What kind of noise?",
+  "16.1": "Short on sleep?",
+  "18": "{636f6c31553819ff}It sounded like\n{rept0e} doing {rept35}.",
+  "21": "{636f6c31553819ff}Yes. I'm so sleepy I might\njust do {rept35}.",
+  "24": "{636f6c31553819ff}I'll go get some proper\nsleep at {rept79}.",
+  "25": "{636f6c31553819ff}Oh, what do you say\nwhen you're sleepy?",
+  "35": "{636f6c31553819ff}Now's the perfect time\nto say {rept5a}!",
+  "36": "{636f6c31553819ff}{rept00},\n{rept5a}!",
+  "37": "{636f6c31553819ff}Thank you for teaching me.\nGood night!"
+}

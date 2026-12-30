@@ -1,0 +1,19 @@
+{
+  "4": "{rept00}, may I ask a favor?",
+  "5": "Could {rept04} have a room,\nplease?",
+  "6.0": "Sure!",
+  "6.1": "Why do you want one?",
+  "8": "I heard you can collect things\nin your own room!",
+  "9": "{rept04} wants a collection, too.",
+  "10.0": "You can have one!",
+  "10.1": "What would you collect?",
+  "12": "Cleaning supplies, maybe?\nOr cute stuffed toys!",
+  "13": "I'd love a really cute room!",
+  "14.0": "You can have one!",
+  "14.1": "Oh, all right.",
+  "19": "{reptba}!",
+  "20": "With lots of stuff in it,\nit'll suit {rept04}!",
+  "21": "I want to make it lovely!",
+  "24": "{rept04} has a room now.",
+  "25": "You can chat privately with\n{rept04} there."
+}

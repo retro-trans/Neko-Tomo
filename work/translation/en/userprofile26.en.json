@@ -1,0 +1,23 @@
+{
+  "4": "{rept00}, may we talk\nfor a minute?",
+  "5": "There's something I'd\nlike to know.",
+  "6": "Do you prefer talking\nor listening to others?",
+  "7.0": "Talking",
+  "7.1": "Listening",
+  "7.2": "No preference",
+  "11": "So you prefer talking,\n{rept00}.",
+  "12": "{rept00}, your stories\nare {repte1}...",
+  "13": "Hee hee. Maybe it's because\nyou love to chat ♪",
+  "18": "So you prefer listening,\n{rept00}.",
+  "20": "That reminds me of something\n{rstr} said.",
+  "21": "Good listeners are\nvery {repte0}!",
+  "22": "{rept00}, that makes\nyou {repte0} ♪",
+  "26": "No preference?",
+  "27": "You like both talking\nand listening, then?",
+  "28": "I see. I think I understand.",
+  "29": "Tell {repte1} tales,\nhear {repte1} ones...",
+  "30": "Both are just as\n{reptb0}!",
+  "33": "{reptba}! I learned a lot ♪",
+  "34": "Please tell me many more\n{repte1} stories.",
+  "35": "{rept04} has lots of\n{repte1} tales too ♪"
+}

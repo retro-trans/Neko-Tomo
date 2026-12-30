@@ -1,0 +1,17 @@
+{
+  "23.0": "{repte5}",
+  "27.0": "{repte5}",
+  "22": "Choose a word to change.",
+  "26": "Choose a word to change.",
+  "13": "You haven't taught us\nthat word yet!",
+  "15": "Please let us know if your\nanswer changes.",
+  "23.1": "{7265746965353100}",
+  "27.1": "{7265746965353100}",
+  "27.2": "{7265746965353200}",
+  "30": "Replace {repte5}.\nEnter a new word.",
+  "37": "Replace {7265746965353100}.\nEnter a new word.",
+  "44": "Replace {7265746965353200}.\nEnter a new word.",
+  "52": "Thanks! I'll remember\n{rstr}!",
+  "54": "{rstr}... Got it ♪",
+  "59": "If you see this message,\nan error occurred."
+}

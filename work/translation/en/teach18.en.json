@@ -1,0 +1,21 @@
+{
+  "4.0": "Cool",
+  "4.1": "Cute",
+  "4.2": "Funny",
+  "7": "{rstr} is cool!",
+  "13": "{rstr} is cute!",
+  "19": "{rstr} is funny!",
+  "30.1": "{rstr}",
+  "30.0": "{rept12}",
+  "21": "If I see them, I'll watch\nfor funny antics ♪",
+  "9": "I might just stare\nif we meet {icon8613}",
+  "15": "I might be smitten\nif we meet {icon8613}",
+  "3": "A friend! What's\n{rstr} like?",
+  "27": "You also told me about\nyour friend {rept12}.",
+  "29": "Who do you play with more?",
+  "33": "You play more with {rept12}!",
+  "35": "So close! {rept04} wants\nto be friends too ♪",
+  "40": "So close! {rept04} wants\nto be friends too ♪",
+  "38": "You play more with\n{rstr}!",
+  "44": "If I meet {rstr},\nI'll be friendly ♪"
+}

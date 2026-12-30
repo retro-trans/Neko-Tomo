@@ -1,0 +1,23 @@
+{
+  "12.2": "I'm not sure.",
+  "5": "{rept00}, heard what\n{rstr} said?",
+  "9": "At {rstr}, someone\nsaw {rst2}!",
+  "11": "At {rstr}? Really?\n{rst2}?!",
+  "12.0": "Sounds true!",
+  "12.1": "Sounds fake!",
+  "16": "I knew it! {rept03}\nbelieved it too!",
+  "18": "There's an old rumor\nthat near {rstr}...",
+  "19": "you can hear the cry\nof {rst2}!",
+  "24": "Oh, you think it's fake,\n{rept00}!",
+  "25": "If {rstr} really has\n{rst2}...",
+  "27": "\"Spot {rst2} at\n{rstr}!\"",
+  "28": "That place could get\nfamous!",
+  "32": "Right! You never know\ntill you see it yourself!",
+  "34": "If we all go to {rstr}\nsomeday...",
+  "35": "I'll look for {rst2}!",
+  "39": "To check if {rst2}\nreally is there...",
+  "40": "I hear {rept56} might\nsend a camera crew!",
+  "42": "So {rept56} might tell\nus if it's true!",
+  "45": "Gotta set {rept56} to\nrecord!",
+  "47": "I can't wait to see it!"
+}

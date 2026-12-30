@@ -1,0 +1,17 @@
+{
+  "4": "{rept00}? I have a question.",
+  "6": "{rept00}, do you look\non the bright side?",
+  "8": "Or do you tend to expect\nthe worst?",
+  "9.0": "Optimist",
+  "9.1": "Pessimist",
+  "15": "{rept00}, you're an optimist!",
+  "17": "It's good to look\non the bright side!",
+  "27": "{rept00}, you're a pessimist.",
+  "29": "Planning for the worst\ncan help in a pinch.",
+  "35": "Team {rept03}?\n{rept03}'s the optimist!",
+  "37": "And {rept04} is\nthe pessimist.",
+  "38": "{rept04} tends to worry\nabout everything...",
+  "41": "But on walks together\nwe're just right!",
+  "44": "Yes! An optimist\nand a pessimist...",
+  "45": "It's nice to have one of each!"
+}

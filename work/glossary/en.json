@@ -1,0 +1,200 @@
+{
+  "language": "en",
+  "title": "Neko Tomo",
+  "policy": "Use the player's chosen names. The Japanese game adds some suffixes to runtime substitutions. Keep each variable intact. Use a warm narrator, an eager first cat and a polite second cat. Avoid inferred genders.",
+  "terms": [
+    [
+      "ネココ",
+      "Nekoko",
+      "Default first cat, speaker 0, movie/first01#24. Eager and encouraging."
+    ],
+    [
+      "トモモ",
+      "Tomomo",
+      "Default second cat, speaker 1, movie/first01#34. Shy and polite."
+    ],
+    [
+      "クマトモ",
+      "Kuma Tomo",
+      "Bear host, movie/first00#11"
+    ],
+    [
+      "しりあい",
+      "Acquaintances",
+      "Relationship stage, hourhand1#127"
+    ],
+    [
+      "キズナ",
+      "Bond",
+      "systemtext#426"
+    ],
+    [
+      "キズナメーター",
+      "Bond Meter",
+      "systemtext#426"
+    ],
+    [
+      "家族レベル",
+      "Family Level",
+      "tuto_text_3#5"
+    ],
+    [
+      "懐中時計",
+      "pocket watch",
+      "hourhand1#121"
+    ],
+    [
+      "おしゃべり",
+      "Chat",
+      "tuto_text_4#5"
+    ],
+    [
+      "もどる",
+      "Back",
+      "tuto_text_1#8"
+    ],
+    [
+      "なでる",
+      "Pet",
+      "open01#20"
+    ],
+    [
+      "ささみスティック",
+      "Chicken Stick",
+      "script_present_table item 0"
+    ],
+    [
+      "ごはん",
+      "Meals",
+      "Cooking menu"
+    ],
+    [
+      "エピソード",
+      "Episode",
+      "Story unlock"
+    ],
+    [
+      "ほしいものメモ",
+      "Wish List",
+      "open09#3"
+    ],
+    [
+      "きせかえ",
+      "Dress Up",
+      "open06#31"
+    ],
+    [
+      "インテリア",
+      "Furniture",
+      "open07#31"
+    ],
+    [
+      "リビング",
+      "living room",
+      "systemtext#428"
+    ],
+    [
+      "お庭",
+      "garden",
+      "open01#4"
+    ],
+    [
+      "ルームメイト",
+      "Roommates",
+      "hourhand3#256"
+    ],
+    [
+      "ニャンスタグラム",
+      "Nyanstagram",
+      "open_element#30"
+    ],
+    [
+      "ネコチューブ",
+      "NekoTube",
+      "open_element#31"
+    ],
+    [
+      "おさかなハンター",
+      "Fish Hunter",
+      "topic 47"
+    ],
+    [
+      "ほんわか",
+      "warm and fuzzy",
+      "hourhand4#113 and hourhand5#163"
+    ],
+    [
+      "キャトワル",
+      "Catwal",
+      "Provisional spelling, topic 321"
+    ],
+    [
+      "トラベルパワー",
+      "Travel Power",
+      "hourhand18#163"
+    ],
+    [
+      "できたて家族",
+      "Brand-New Family",
+      "hourhand8#142"
+    ],
+    [
+      "あんしん家族",
+      "Family at Ease",
+      "hourhand13#200"
+    ],
+    [
+      "しんらい家族",
+      "Trusting Family",
+      "hourhand17#117"
+    ],
+    [
+      "たいせつ家族",
+      "Cherished Family",
+      "hourhand21#325"
+    ],
+    [
+      "えいえん家族",
+      "Forever Family",
+      "hourhand24#189"
+    ],
+    [
+      "ニャンだフル",
+      "pawsome",
+      "hourhand6#244"
+    ],
+    [
+      "クロ",
+      "Kuro",
+      "Stray dog, patrol0107"
+    ],
+    [
+      "クマネコトモ探てい団",
+      "Kuma Neko Tomo Detectives",
+      "patrol0108"
+    ],
+    [
+      "池の主",
+      "Pond Lord",
+      "patrol0109 and patrol0110"
+    ]
+  ],
+  "variables": {
+    "rept00": "player",
+    "rept03": "first cat",
+    "rept04": "second cat",
+    "reptba": "learned thanks",
+    "repta9": "learned praise for food",
+    "rstr": "runtime string",
+    "reptb4": "learned phrase before eating",
+    "rept9b": "favorite color",
+    "repta3": "cheer",
+    "rept05": "tree",
+    "reptb7": "apology",
+    "reptbc": "homecoming greeting",
+    "reptb8": "welcome home",
+    "reptbb": "leaving home",
+    "reptb6": "send-off",
+    "repte2": "intensifier, check variable grammar"
+  }
+}

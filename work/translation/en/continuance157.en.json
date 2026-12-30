@@ -1,0 +1,22 @@
+{
+  "18.0": "Exactly!",
+  "18.1": "Partly right.",
+  "18.2": "Way off!",
+  "52": "We'll keep thinking\nof you, {rept00}...",
+  "4": "Hey, {rept00}! Team\n{rept03}...",
+  "6": "has been thinking\nabout you again, {rept00}.",
+  "9": "When we miss you,\nwe wonder about everything!",
+  "10": "So, {rept00}...",
+  "12": "When you're determined\nto ace {rstr}...",
+  "14": "you whisper, \"{rept00},\n{reptac}!\"",
+  "15": "\"{rept00}, {repta4}!\"",
+  "17": "Is that how you cheer\nyourself on? Are we right?",
+  "21": "Really? We got it? Yay!",
+  "23": "Glad we thought so much\nabout you, {rept00}!",
+  "31": "Partly right! I wonder\nwhich part we missed.",
+  "33": "Maybe you say \"{repte2}\"\nas well.",
+  "40": "Oops! Wrong guess.",
+  "42": "{rept00}, even if you\nskip the self-talk...",
+  "44": "{rept12} can tell you\n\"{repta3}\"!",
+  "54": "Hear us out sometimes\nand see if we're right!"
+}

@@ -1,0 +1,19 @@
+{
+  "4.0": "Cool",
+  "4.1": "Cute",
+  "4.2": "Funny",
+  "30.1": "{rstr}",
+  "30.0": "{rept1d}",
+  "40": "If I meet {rstr},\nI'll be friendly ♪",
+  "19": "{rstr} is funny!",
+  "36": "Got it! I'll remember\n{rstr}!",
+  "3": "Hmm... What's {rstr} like?",
+  "7": "{rstr} is cool!",
+  "9": "I'd love to see that {icon8613}",
+  "13": "{rstr} is cute!",
+  "15": "I'd love to meet someone cute!",
+  "21": "{rstr} sounds funny!\nI'd love to meet them!",
+  "27": "Your teacher or boss\nis called {rept1d}.",
+  "29": "Who are you closer to?",
+  "33": "Got it! I'll remember\n{rept1d}!"
+}

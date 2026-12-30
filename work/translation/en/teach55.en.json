@@ -1,0 +1,20 @@
+{
+  "5.0": "Close",
+  "5.1": "A bit far",
+  "5.2": "Far",
+  "8": "{rstr} is close by!",
+  "14": "{rstr} is a bit far away!",
+  "22": "I'll get ready before\nI go to {rstr}.",
+  "30": "Which place do you like best,\n{rept00}?",
+  "31.1": "{rstr}",
+  "31.0": "{rept7e}",
+  "20": "{rstr} is a long way away!",
+  "10": "We could go together.",
+  "16": "It might be too far\nfor us all to go.",
+  "41": "I'll remember {rstr}!",
+  "3": "{rstr} hosts events!",
+  "4": "Is {rstr} far from home?",
+  "28": "I remember the venue,\n{rept7e}!",
+  "34": "Oh! I'll remember the name\n{rept7e}!",
+  "37": "Oh! I'll remember\n{rstr}!"
+}

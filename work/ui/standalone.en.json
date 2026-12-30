@@ -1,0 +1,407 @@
+{
+  "enent_title_text/event_title_00": [
+    "A Meeting in the Garden",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_01": [
+    "I Can Talk!",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_02": [
+    "Hello Again!",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_03": [
+    "Let's Introduce Ourselves",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_04": [
+    "A Happy Meal Together",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_05": [
+    "Planting Day",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_06": [
+    "Rain, a Bath and Two Wet Cats",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_07": [
+    "A Nap Together",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_08": [
+    "Our First Fight and Making Up",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_09": [
+    "I Want to Write a Letter",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_10": [
+    "Let's Go See the Fireworks!",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_11": [
+    "Hooray for Packed Lunches!",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_12": [
+    "A Night Walk and a Kitty Secret...",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_13": [
+    "A Map of Our Beloved Town",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_14": [
+    "Hot Forehead, Warm Heart",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_15": [
+    "Help! A Cat's Gone Missing!",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_16": [
+    "Look How Big We've Grown!",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_17": [
+    "The Cats Have a Confession",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_18": [
+    "A Kitty Dream and a Promise",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_19": [
+    "See You Later!",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_20": [
+    "We're Home!",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_21": [
+    "A Souvenir from Catwal",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_22": [
+    "Off to the Aquarium!",
+    "outline",
+    24
+  ],
+  "enent_title_text/event_title_23": [
+    "The Day the Watch Stops",
+    "outline",
+    24
+  ],
+  "material_name/material_name_00": [
+    "Money",
+    "outline",
+    13
+  ],
+  "material_name/material_name_01": [
+    "Wood",
+    "outline",
+    13
+  ],
+  "material_name/material_name_02": [
+    "Shell",
+    "outline",
+    13
+  ],
+  "material_name/material_name_03": [
+    "Pebble",
+    "outline",
+    13
+  ],
+  "material_name/material_name_04": [
+    "Empty Can",
+    "outline",
+    13
+  ],
+  "material_name/material_name_05": [
+    "Coral",
+    "outline",
+    13
+  ],
+  "material_name/material_name_06": [
+    "Cotton",
+    "outline",
+    13
+  ],
+  "material_name/material_name_07": [
+    "Four-Leaf Clover",
+    "outline",
+    13
+  ],
+  "material_name/material_name_08": [
+    "Bottled Sand",
+    "outline",
+    13
+  ],
+  "material_name/material_name_09": [
+    "Feather",
+    "outline",
+    13
+  ],
+  "material_name/material_name_10": [
+    "Star Candy",
+    "outline",
+    13
+  ],
+  "material_name/material_name_11": [
+    "Happy Water",
+    "outline",
+    13
+  ],
+  "handwrite_word/word_daijobu": [
+    "ダイジョウブ",
+    "trace"
+  ],
+  "handwrite_word/word_daisuki": [
+    "だいすき",
+    "trace"
+  ],
+  "handwrite_word/word_honwaka": [
+    "ほんわか",
+    "trace"
+  ],
+  "handwrite_word/word_itsumo_issho": [
+    "いつもいっしょ",
+    "trace"
+  ],
+  "handwrite_word/word_karite_kita_neko": [
+    "かりてきたネコ",
+    "trace"
+  ],
+  "handwrite_word/word_kazoku": [
+    "かぞく",
+    "trace"
+  ],
+  "handwrite_word/word_nadenade": [
+    "ナデナデ",
+    "trace"
+  ],
+  "handwrite_word/word_neko_kawaigari": [
+    "ネコかわいがり",
+    "trace"
+  ],
+  "handwrite_word/word_neko_ni_koban": [
+    "ネコにコバン",
+    "trace"
+  ],
+  "handwrite_word/word_neko_no_te_mo_karitai": [
+    "ネコの手もかりたい",
+    "trace"
+  ],
+  "handwrite_word/word_neko_wo_kaburu": [
+    "ネコをかぶる",
+    "trace"
+  ],
+  "handwrite_word/word_nyandafuru": [
+    "ニャンだフル",
+    "trace"
+  ],
+  "handwrite_word/word_ouchi": [
+    "おうち",
+    "trace"
+  ],
+  "handwrite_word/word_seicho": [
+    "せいちょう",
+    "trace"
+  ],
+  "handwrite_word/word_shiawase": [
+    "しあわせ",
+    "trace"
+  ],
+  "daily_icon/daily_icon_00": [
+    "Go fishing",
+    "daily",
+    11
+  ],
+  "daily_icon/daily_icon_01": [
+    "Take photos",
+    "daily",
+    11
+  ],
+  "daily_icon/daily_icon_02": [
+    "Go on patrol",
+    "daily",
+    11
+  ],
+  "daily_icon/daily_icon_03": [
+    "Harvest",
+    "daily",
+    11
+  ],
+  "daily_icon/daily_icon_04": [
+    "Chat",
+    "daily",
+    11
+  ],
+  "daily_icon/daily_icon_05": [
+    "Pet a cat",
+    "daily",
+    11
+  ],
+  "daily_icon/daily_icon_06": [
+    "Old Maid",
+    "daily",
+    11
+  ],
+  "daily_icon/daily_icon_07": [
+    "Karuta",
+    "daily",
+    11
+  ],
+  "daily_icon/daily_icon_08": [
+    "Play ball",
+    "daily",
+    11
+  ],
+  "daily_icon/daily_icon_09": [
+    "Boxes",
+    "daily",
+    11
+  ],
+  "daily_icon/daily_icon_10": [
+    "Cat teaser",
+    "daily",
+    11
+  ],
+  "daily_icon/daily_icon_11": [
+    "Feed a cat",
+    "daily",
+    11
+  ],
+  "mg02_guide/mg02_ss_03": [
+    "Guide 4",
+    "button",
+    15
+  ],
+  "mg02_guide/mg02_ss_04": [
+    "Guide 5",
+    "button",
+    15
+  ],
+  "mg02_guide/mg02_ss_05": [
+    "Guide 6",
+    "button",
+    15
+  ],
+  "mg02_guide/mg02_ss_06": [
+    "Guide 7",
+    "button",
+    15
+  ],
+  "mg02_guide/mg02_ss_07": [
+    "Guide 8",
+    "button",
+    15
+  ],
+  "mg02_guide/mg02_ss_08": [
+    "Guide 9",
+    "button",
+    15
+  ],
+  "mg02_guide/mg02_ss_09": [
+    "Guide 10",
+    "button",
+    15
+  ],
+  "sugoroku_guide/sugoroku_ss_04": [
+    "Guide 5",
+    "button",
+    15
+  ],
+  "sugoroku_guide/sugoroku_ss_05": [
+    "Guide 6",
+    "button",
+    15
+  ],
+  "sugoroku_guide/sugoroku_ss_06": [
+    "Guide 7",
+    "button",
+    15
+  ],
+  "sugoroku_guide/sugoroku_ss_07": [
+    "Guide 8",
+    "button",
+    15
+  ],
+  "sugoroku_guide/sugoroku_ss_08": [
+    "Guide 9",
+    "button",
+    15
+  ],
+  "sugoroku_guide/sugoroku_ss_09": [
+    "Guide 10",
+    "button",
+    15
+  ],
+  "gardening_guide/gardening_ss_01": [
+    "55,1,84,13,Seed|55,46,84,58,Pot",
+    "guidepic",
+    9
+  ],
+  "gardening_guide/gardening_ss_02": [
+    "101,4,140,20,Grows",
+    "guidepic",
+    9
+  ],
+  "gardening_guide/gardening_ss_04": [
+    "107,19,126,35,Bag",
+    "guidepic",
+    9
+  ],
+  "mg02_guide/mg02_ss_00": [
+    "38,2,104,14,Choose bait|23,76,88,88,Angler Lv.",
+    "guidepic",
+    9
+  ],
+  "mg02_guide/mg02_ss_01": [
+    "16,2,86,13,It's a bite!|50,36,92,50,Hooked!",
+    "guidepic",
+    9
+  ],
+  "sugoroku_guide/sugoroku_ss_00": [
+    "15,1,85,13,Let's go!",
+    "guidepic",
+    9
+  ],
+  "sugoroku_guide/sugoroku_ss_02": [
+    "15,1,85,13,Yay!",
+    "guidepic",
+    9
+  ],
+  "sugoroku_guide/sugoroku_ss_03": [
+    "15,1,85,13,We made it!",
+    "guidepic",
+    9
+  ]
+}

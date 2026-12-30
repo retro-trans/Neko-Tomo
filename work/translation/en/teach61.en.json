@@ -1,0 +1,16 @@
+{
+  "24.1": "{rstr}",
+  "24.0": "{rept48}",
+  "3": "{rstr}! Do you take\nlessons, {rept00}?",
+  "4.0": "I do!",
+  "4.1": "I don't",
+  "7": "{rept00}, you study\n{rstr}!",
+  "9": "{rstr} lessons! Can I\nwatch, {rept00}?",
+  "13": "{rept00}, you don't\nstudy {rstr}.",
+  "15": "I wonder what {rstr}\nis like!",
+  "21": "I remember the lessons,\n{rept48}!",
+  "23": "{rept00}, which class\ndo you recommend?",
+  "27": "Got it! I'll remember\nthe name {rept48}!",
+  "30": "Got it! I'll remember\n{rstr}!",
+  "34": "I wanna try {rstr}!"
+}

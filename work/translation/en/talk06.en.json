@@ -1,0 +1,17 @@
+{
+  "43.0": "I'll tell you",
+  "43.1": "I won't tell",
+  "17": "{636f6c31553819ff}{rept00}, what's\nyour best feature?",
+  "21": "{636f6c31553819ff}Hey, hey, {rept00}!",
+  "22": "{636f6c31553819ff}I watched that show\nyou mentioned, {rstr}!",
+  "24.0": "Like {rstr}?",
+  "24.1": "And {rept0e}?",
+  "26": "{636f6c31553819ff}{rept00}! {rept03}\nloves {rstr}!",
+  "27": "{636f6c31553819ff}I rewatched {rstr}\nthree times! So good!",
+  "28": "{636f6c31553819ff}{rept0e} was in it too!\nSo pawsome ♪",
+  "33": "{636f6c31553819ff}I spotted {rept0e} right\naway! So pawsome ♪",
+  "34": "{636f6c31553819ff}As pawsome as the tuft\non {rept03}'s head!",
+  "39": "{636f6c31553819ff}So, {rept00}, what's\nyour best feature?",
+  "49": "{636f6c31553819ff}{dflt}'s {rept67}?\nPawsome too, I bet!",
+  "50": "{636f6c31553819ff}{rept53} for the chat!\nSee ya!"
+}

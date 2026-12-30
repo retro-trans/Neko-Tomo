@@ -1,0 +1,13 @@
+{
+  "4": "Which test?",
+  "5.0": "Cat A",
+  "5.1": "Cat B",
+  "5.2": "Exit",
+  "7": "Start petting Cat A.",
+  "15": "Cat A success",
+  "22": "Cat A failure",
+  "27": "Start petting Cat B.",
+  "33": "Cat B success",
+  "40": "Cat B failure",
+  "45": "Exiting."
+}

@@ -1,0 +1,19 @@
+{
+  "4.0": "Cool",
+  "4.1": "Cute",
+  "4.2": "Funny",
+  "30.1": "{rstr}",
+  "36": "Oh! I'll remember the name\n{rstr}!",
+  "40": "Oh! I'll remember the name\n{rstr}!",
+  "30.0": "{rept8d}",
+  "33": "Got it! I'll remember\nthe name {rept8d}!",
+  "21": "If I spot one, I'll watch\nfor funny antics ♪",
+  "29": "{rept00}, which is\nyour favorite?",
+  "3": "{rstr} is an animal!\nCute or cool?",
+  "7": "{rstr} is a cool animal!",
+  "9": "{rstr} is so cool!\nI'm a fan {icon8613}",
+  "13": "{rstr} is a cute animal!",
+  "15": "I'd melt on the spot {icon8613}",
+  "19": "{rstr} is a funny animal!",
+  "27": "You told me about an\nanimal called {rept8d}."
+}

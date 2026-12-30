@@ -1,0 +1,18 @@
+{
+  "27": "Which do you like better,\n{rept00}?",
+  "28.1": "{rstr}",
+  "34": "Oh, I see! I'll remember\nthe name {rstr}!",
+  "38": "I'll remember the name\n{rstr}!",
+  "28.0": "{rept61}",
+  "19": "{rept04} is curious\nabout {rstr}!",
+  "5": "{rept00}, how often\ndo you read {rstr}?",
+  "6.0": "Often",
+  "6.1": "Sometimes",
+  "6.2": "Hardly ever",
+  "9": "You read {rstr} a lot!",
+  "13": "{rept00}, you sometimes\nread {rstr}.",
+  "17": "{rept00}, you rarely\nread {rstr}!",
+  "3": "{rstr} is a magazine!",
+  "25": "I remember the magazine\n{rept61}!",
+  "31": "Okay! I'll remember\nthe name {rept61}!"
+}

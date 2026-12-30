@@ -1,0 +1,16 @@
+{
+  "9": "I'll be sure to remember!",
+  "15": "I'll be sure to remember!",
+  "24.1": "{rstr}",
+  "24.0": "{rept46}",
+  "3": "{rstr}! Do you go\nthere, {rept00}?",
+  "4.0": "I do",
+  "4.1": "I don't",
+  "7": "So you go to {rstr}!",
+  "13": "{rept00}, you don't go\nto {rstr}...",
+  "21": "I remember the school,\n{rept46}!",
+  "23": "Which do you like better?",
+  "27": "Okay! I'll remember\nthe name {rept46}!",
+  "30": "Okay! I'll remember\nthe name {rstr}!",
+  "34": "I'd love to visit {rstr}!"
+}

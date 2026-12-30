@@ -1,0 +1,21 @@
+{
+  "8.2": "I'm not sure",
+  "6": "So tell me something.",
+  "5": "{rept00}, you don't\nget on with {rept91}.",
+  "7": "Are {rept12} and\n{rept91} good friends?",
+  "8.0": "They're close",
+  "8.1": "Not really",
+  "11": "{rept12} and {rept91}\nare good friends!",
+  "12": "If they're close to\n{rept12}...",
+  "13": "{rept00} may chat a lot\nwith {rept91}...",
+  "14": "{repta3},\n{rept00}!",
+  "18": "{rept12} and {rept91}\naren't close, huh?",
+  "19": "Whew! If they were close\nto {rept12}...",
+  "20": "{rept00}, you'd chat\na lot with {rept91}!",
+  "24": "{rept12} and {rept91}...\nYou're not sure?",
+  "25": "If you can't tell, they\ncan't be that close!",
+  "26": "That's what {rept03} thinks!",
+  "30": "What if {rept03}\nmeets {rept91}?",
+  "31": "I should at least\nsay '{reptb5},' right...?",
+  "32": "Saying hi to {rept91}...\nGulp! I'll try!"
+}

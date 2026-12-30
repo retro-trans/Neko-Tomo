@@ -1,0 +1,23 @@
+{
+  "7.0": "{rept03}",
+  "7.1": "{rept04}",
+  "4": "Time to talk! Which cat\nshould speak?",
+  "7.2": "End speech test",
+  "9": "Enter any text.",
+  "27": "Enter any text.",
+  "12": "{rstr}",
+  "23": "{rstr}",
+  "30": "{rstr}",
+  "41": "{rstr}",
+  "16": "Say it again?",
+  "18.0": "Say it again",
+  "34": "Say it again?",
+  "36.0": "Say it again",
+  "18.1": "Teach another word",
+  "36.1": "Teach another word",
+  "18.2": "Choose another cat",
+  "36.2": "Choose another cat",
+  "48": "Thank you for playing!",
+  "50": "Thanks for playing!\nBack to the last screen!",
+  "2": "System"
+}

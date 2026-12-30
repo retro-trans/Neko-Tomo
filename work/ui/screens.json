@@ -1,0 +1,123 @@
+{
+  "version": "0.1.0",
+  "layout": "Screenshot coordinates in pixels. Top starts at 0,0. Subtract 40,240 for lower-screen touch coordinates.",
+  "boxes": "Approximate [x,y,width,height] for the visible regions, not runtime pane sizes.",
+  "captures": [
+    [
+      5,
+      4160,
+      "hourhand1#32",
+      [
+        42,
+        201,
+        304,
+        38
+      ]
+    ],
+    [
+      15,
+      8186,
+      "hourhand1#70",
+      [
+        60,
+        309,
+        280,
+        100
+      ]
+    ],
+    [
+      37,
+      18658,
+      "systemtext#18",
+      [
+        53,
+        290,
+        294,
+        110
+      ]
+    ],
+    [
+      43,
+      21514,
+      "minutehand0101#48",
+      [
+        60,
+        309,
+        280,
+        100
+      ]
+    ],
+    [
+      75,
+      36870,
+      "systemtext#426",
+      [
+        55,
+        275,
+        290,
+        137
+      ]
+    ],
+    [
+      103,
+      50198,
+      "hourhand2#62",
+      [
+        60,
+        309,
+        280,
+        100
+      ]
+    ],
+    [
+      118,
+      57338,
+      "open01#6",
+      [
+        60,
+        282,
+        280,
+        162
+      ]
+    ],
+    [
+      123,
+      59718,
+      "open01#21",
+      [
+        42,
+        201,
+        304,
+        38
+      ]
+    ],
+    [
+      127,
+      61622,
+      "petting graphics pending",
+      [
+        0,
+        0,
+        400,
+        240
+      ]
+    ]
+  ],
+  "extra": {
+    "save.png": [
+      "savecheck",
+      75761,
+      "systemtext#2"
+    ],
+    "saved.png": [
+      "savecheck",
+      76017,
+      "systemtext#4"
+    ],
+    "continue.png": [
+      "confirm",
+      1978,
+      "birthday#282 or restart#16"
+    ]
+  }
+}

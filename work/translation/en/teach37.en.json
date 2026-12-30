@@ -1,0 +1,16 @@
+{
+  "4.0": "Cool",
+  "4.1": "Cute",
+  "4.2": "Funny",
+  "24.1": "{rstr}",
+  "30": "Oh! I'll remember the name\n{rstr}!",
+  "34": "Oh! I'll remember the name\n{rstr}!",
+  "24.0": "{rept21}",
+  "27": "Got it! I'll remember\nthe name {rept21}!",
+  "3": "A pet! Is {rstr}\ncute or cool?",
+  "7": "So cool! I'd love to meet\n{rstr} {icon8613}",
+  "11": "So cute! I'd love to spoil\n{rstr} {icon8613}",
+  "15": "So funny! I'd love to meet\n{rstr} {icon8613}",
+  "21": "You told me about\na pet called {rept21}.",
+  "23": "{rept00}, which is\nyour favorite?"
+}

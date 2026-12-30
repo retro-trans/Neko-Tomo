@@ -1,0 +1,14 @@
+{
+  "20.1": "{rstr}",
+  "20.0": "{rept4a}",
+  "23": "Got it! I'll remember\nthe name {rept4a}!",
+  "26": "Oh! I'll remember\n{rstr}!",
+  "4.0": "I am",
+  "4.1": "I'm not",
+  "11": "{rept00}, you haven't\njoined {rstr}.",
+  "3": "{rstr}! Are you\na member, {rept00}?",
+  "7": "{rept00}, so you do\n{rstr}!",
+  "17": "Besides {rstr},\nI remember {rept4a}!",
+  "19": "Which do you recommend?",
+  "30": "I wanna try {rstr} ♪"
+}

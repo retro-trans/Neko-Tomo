@@ -1,0 +1,19 @@
+{
+  "6.0": "I'll tell you",
+  "6.1": "Hmm, let me think",
+  "8.3": "I'll tell you after all",
+  "4": "{rept00}, could you tell me\nsomething?",
+  "5": "Who do you often run into\nat {rept79}?",
+  "8.0": "A neighbor",
+  "8.1": "A look-alike",
+  "8.2": "A black cat",
+  "21": "{rept16}, right?",
+  "22": "When {rept04} visits\n{rept79}...",
+  "23": "...I always see the same person.",
+  "24": "Maybe that's {rept16}!",
+  "25": "Next time I'll ask,\n\"Are you {rept16}?\"",
+  "26": "I'll go right up and say hello!",
+  "10": "a neighbor",
+  "13": "a look-alike",
+  "16": "a black cat"
+}

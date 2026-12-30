@@ -1,0 +1,18 @@
+{
+  "27": "Which do you like better,\n{rept00}?",
+  "28.1": "{rstr}",
+  "35": "I'll remember the name\n{rstr}!",
+  "39": "I'll remember the name\n{rstr}!",
+  "28.0": "{rept6b}",
+  "25": "You taught me {rept6b}\nlast time too, right?",
+  "31": "Got it! I'll remember\nthe name {rept6b}!",
+  "3": "{rept00}, how often\ndo you use {rstr}?",
+  "4.0": "Every day",
+  "4.1": "Sometimes",
+  "4.2": "Hardly ever",
+  "9": "{rept04} wants to try\n{rstr} too!",
+  "13": "{rept00}, you sometimes\nuse {rstr}!",
+  "17": "{rept00}, you rarely\nuse {rstr}!",
+  "7": "{rept00}, you use\n{rstr} every day!",
+  "19": "You know {rstr} anyway!\nWow, {rept00}!"
+}

@@ -1,0 +1,17 @@
+{
+  "4": "{rept00}, listen! Listen!",
+  "6": "Heat brings mosquitoes,\nbugs that make you itch!",
+  "8": "{rept00}, any mosquito\nbites this July?",
+  "9.0": "Got bitten",
+  "9.1": "Not yet",
+  "11": "Oh, no! You got bitten?!\n{reptb3}!",
+  "13": "How dare it bite\n{rept00}!",
+  "14": "That mosquito should\nsay '{reptb7}'!",
+  "18": "No bites yet! What a relief!",
+  "20": "I hope it stays that way!",
+  "23": "I'll shoo mosquitoes\naway from {rept00}!",
+  "27": "I'll wave my {rstr}\nand chase them off!",
+  "29": "I'll huff and puff and\nblow them away, too!",
+  "31": "This summer, we're\n{rept00}'s Mosquito Patrol!",
+  "33": "Mosquitoes, stay away\nfrom {rept00}, please!"
+}

@@ -1,0 +1,19 @@
+{
+  "4": "{rept00}, may I ask\nyou something?",
+  "7": "Read any books lately?",
+  "8.0": "I have",
+  "8.1": "I don't think so",
+  "10": "Wow! {rept00}, you're\n{repte2} smart!",
+  "12": "{rept00}, you can read\nbooks with words. Wow!",
+  "15": "Oh, you haven't?",
+  "17": "Maybe you've been too busy\nto read.",
+  "21": "I hear April 2 is, um...\na library's birthday.",
+  "23": "Team {rept03} can read\nbooks with few words!",
+  "25": "We're reading a\n{repte1} book now!",
+  "27": "It's called 'The Great\n{rept8d} Adventure.'",
+  "30": "A little {rept8d} goes\nto find lost friends...",
+  "32": "and travels all alone\nthrough {rstr}!",
+  "34": "It makes my {rept8c}\ntingle with excitement!",
+  "36": "Let's read it together,\n{rept00}!",
+  "38": "I can't wait to read it\nwith everyone! ♪"
+}

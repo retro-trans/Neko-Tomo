@@ -1,0 +1,17 @@
+{
+  "6.0": "Close",
+  "6.1": "A bit far",
+  "6.2": "Far",
+  "13": "{rstr} is a bit far away!",
+  "25": "Which place do you like best,\n{rept00}?",
+  "26.1": "{rstr}",
+  "26.0": "{rept78}",
+  "3": "{rstr} is a clothing shop!",
+  "5": "Is {rstr} near or far?",
+  "9": "{rstr} is nearby!\nI wanna go ♪",
+  "17": "{rstr} is far...\nI'll plan ahead!",
+  "23": "I know another clothing shop,\n{rept78}!",
+  "29": "Your favorite is {rept78}!\nI'll remember!",
+  "32": "Your favorite is {rstr}!\nI'll remember!",
+  "36": "Your favorite is {rstr}!\nI'll remember!"
+}

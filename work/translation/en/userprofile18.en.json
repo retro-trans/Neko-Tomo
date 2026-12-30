@@ -1,0 +1,15 @@
+{
+  "4": "{rept00}, tell me something...",
+  "5": "{rept00}, do you like\nwaiting in line?",
+  "6.0": "I like it",
+  "6.1": "I don't",
+  "10": "You like it! {rept03}\nisn't so sure.",
+  "11": "I get bored so fast\nwaiting quietly!",
+  "17": "I get bored so fast\nwaiting quietly!",
+  "16": "You hate lines!\nSo does {rept03}!",
+  "21": "There was a line at\n{rept77} the other day.",
+  "22": "There was a sale on\n{rept4c}...",
+  "23": "{rept03} got in line,\nbut gave up halfway!",
+  "25": "Looks like you just wait,\nbut it's kinda hard.",
+  "26": "{reptba}! Let's chat\nagain soon ♪"
+}

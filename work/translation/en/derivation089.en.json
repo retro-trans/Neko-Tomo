@@ -1,0 +1,15 @@
+{
+  "25": "{reptba}.",
+  "5": "{rept00}, that\n{repte1} film you recall...",
+  "6": "It's {rept5b}, right?\nSo I was wondering...",
+  "8": "Does {rept5b} have\n{rstr} in it?",
+  "9.0": "Yes, it does",
+  "9.1": "No, it doesn't",
+  "12": "So {rept5b} does have\n{rstr} in it!",
+  "13": "Oh... I wonder what the role\nwas like.",
+  "14": "Now I want to see\n{rept5b} even more!",
+  "18": "So {rept5b} doesn't\nhave {rstr} in it!",
+  "19": "Maybe {rstr} doesn't\nfit that kind of movie.",
+  "20": "Ooh, now I want to see\n{rept5b} even more!",
+  "24": "Learning about {rept5b}\nmakes me {repta8}!"
+}

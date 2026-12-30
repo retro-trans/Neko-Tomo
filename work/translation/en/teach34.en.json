@@ -1,0 +1,19 @@
+{
+  "4.0": "Cool",
+  "4.1": "Cute",
+  "4.2": "Funny",
+  "7": "{rstr} is cool!",
+  "19": "{rstr} is funny!",
+  "30.1": "{rstr}",
+  "36": "Oh! I'll remember the name\n{rstr}!",
+  "40": "I'll remember the name\n{rstr}!",
+  "30.0": "{rept17}",
+  "33": "Got it! I'll remember\nthe name {rept17}!",
+  "3": "{rstr} acts? What's\nthat person like?",
+  "9": "Cool actor! I'd love to\nmeet {rstr} {icon8613}",
+  "13": "I see... {rstr} is cute!",
+  "15": "Cute actor! I'd love to\nmeet {rstr} {icon8613}",
+  "21": "A funny actor! I'll look\nup {rstr} later.",
+  "27": "You told me about\nthe actor {rept17}.",
+  "29": "{rept00}, which is\nyour favorite?"
+}

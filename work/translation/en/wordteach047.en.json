@@ -1,0 +1,20 @@
+{
+  "4": "{636f6c31553819ff}{rept00}, you like\n{rept77}, right?",
+  "5": "{636f6c31553819ff}{rept77}! {rept03}'s\n{dflt} curious!",
+  "6": "{636f6c31553819ff}Is {rept77} pricey?\nOr not so much?",
+  "7.0": "Pricey.",
+  "7.1": "Average.",
+  "7.2": "Pretty cheap.",
+  "10": "{636f6c31553819ff}What?! {rept77} is expensive?",
+  "11": "{636f6c31553819ff}Aw... {rept03} wanted\nto visit {rept77}...",
+  "12": "{636f6c31553819ff}Too pricey to visit\n{rept77}, huh...",
+  "16": "{636f6c31553819ff}So {rept77} has ordinary\nprices!",
+  "17": "{636f6c31553819ff}Great! Maybe {rept03} can\ngo if I save up!",
+  "18": "{636f6c31553819ff}{rept03} wants to go\nto {rept77} too!",
+  "24": "{636f6c31553819ff}{rept03} wants to go\nto {rept77} too!",
+  "22": "{636f6c31553819ff}So {rept77} is pretty cheap!",
+  "23": "{636f6c31553819ff}Yay! Then even {rept03}\nmight get to go!",
+  "28": "{636f6c31553819ff}Oh! First I gotta ask\nif cats are welcome!",
+  "29": "{636f6c31553819ff}{rept00}, when you visit\n{rept77}...",
+  "30": "{636f6c31553819ff}Ask if cats are welcome too!\nPlease!"
+}

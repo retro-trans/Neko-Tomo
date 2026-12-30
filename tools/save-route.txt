@@ -1,0 +1,1454 @@
+advance 1270
+tap A
+advance 90
+tap A
+advance 1300
+tap A
+advance 120
+press A 6
+advance 360
+press A 6
+advance 330
+press A 6
+advance 330
+press A 6
+advance 330
+press A 6
+advance 330
+press A 6
+advance 300
+press A 6
+advance 300
+press A 6
+advance 300
+press A 6
+advance 300
+press A 6
+advance 300
+press A 6
+advance 300
+press A 6
+advance 300
+touch 140 76 3
+touch 145 76 3
+touch 150 76 3
+touch 155 76 3
+touch 160 76 3
+touch 165 76 3
+touch 170 76 3
+touch 175 76 3
+touch 170 76 3
+touch 165 76 3
+touch 160 76 3
+touch 155 76 3
+touch 150 76 3
+touch 145 76 3
+touch 140 76 3
+touch 145 76 3
+touch 150 76 3
+touch 155 76 3
+touch 160 76 3
+touch 165 76 3
+touch 170 76 3
+touch 175 76 3
+touch 170 76 3
+touch 165 76 3
+touch 160 76 3
+touch 155 76 3
+touch 150 76 3
+touch 145 76 3
+touch 140 76 3
+touch 145 76 3
+touch 150 76 3
+touch 155 76 3
+touch 160 76 3
+touch 165 76 3
+touch 170 76 3
+touch 175 76 3
+touch 170 76 3
+touch 165 76 3
+touch 160 76 3
+touch 155 76 3
+touch 150 76 3
+touch 145 76 3
+touch 140 76 3
+touch 145 76 3
+touch 150 76 3
+touch 155 76 3
+touch 160 76 3
+touch 165 76 3
+touch 170 76 3
+touch 175 76 3
+touch 170 76 3
+touch 165 76 3
+touch 160 76 3
+touch 155 76 3
+touch 150 76 3
+touch 145 76 3
+touch 140 76 3
+touch 145 76 3
+touch 150 76 3
+touch 155 76 3
+touch 160 76 3
+touch 165 76 3
+touch 170 76 3
+touch 175 76 3
+touch 170 76 3
+touch 165 76 3
+touch 160 76 3
+touch 155 76 3
+touch 150 76 3
+touch 145 76 3
+touch 140 76 3
+touch 145 76 3
+touch 150 76 3
+touch 155 76 3
+touch 160 76 3
+touch 165 76 3
+touch 170 76 3
+touch 175 76 3
+touch 170 76 3
+touch 165 76 3
+touch 160 76 3
+touch 155 76 3
+touch 150 76 3
+touch 145 76 3
+touch 140 76 3
+touch 145 76 3
+touch 150 76 3
+touch 155 76 3
+touch 160 76 3
+touch 165 76 3
+touch 170 76 3
+touch 175 76 3
+touch 170 76 3
+touch 165 76 3
+touch 160 76 3
+touch 155 76 3
+touch 150 76 3
+touch 145 76 3
+touch 140 76 3
+touch 145 76 3
+touch 150 76 3
+touch 155 76 3
+touch 160 76 3
+touch 165 76 3
+touch 170 76 3
+touch 175 76 3
+touch 170 76 3
+touch 165 76 3
+touch 160 76 3
+touch 155 76 3
+touch 150 76 3
+touch 145 76 3
+touch 140 76 3
+touch 145 76 3
+touch 150 76 3
+touch 155 76 3
+touch 160 76 3
+touch 165 76 3
+touch 170 76 3
+touch 175 76 3
+touch 170 76 3
+touch 165 76 3
+touch 160 76 3
+touch 155 76 3
+touch 150 76 3
+touch 145 76 3
+touch 140 76 3
+touch 145 76 3
+touch 150 76 3
+touch 155 76 3
+touch 160 76 3
+touch 165 76 3
+touch 170 76 3
+touch 175 76 3
+touch 170 76 3
+touch 165 76 3
+touch 160 76 3
+touch 155 76 3
+touch 150 76 3
+touch 145 76 3
+touch 140 76 3
+touch 145 76 3
+touch 150 76 3
+touch 155 76 3
+touch 160 76 3
+touch 165 76 3
+touch 170 76 3
+touch 175 76 3
+touch 170 76 3
+touch 165 76 3
+touch 160 76 3
+touch 155 76 3
+touch 150 76 3
+touch 145 76 3
+touch 140 76 3
+touch 145 76 3
+touch 150 76 3
+touch 155 76 3
+touch 160 76 3
+touch 165 76 3
+touch 170 76 3
+touch 175 76 3
+touch 170 76 3
+touch 165 76 3
+touch 160 76 3
+touch 155 76 3
+touch 150 76 3
+touch 145 76 3
+touch 140 76 3
+touch 145 76 3
+touch 150 76 3
+touch 155 76 3
+touch 160 76 3
+touch 165 76 3
+touch 170 76 3
+touch 175 76 3
+touch 170 76 3
+touch 165 76 3
+touch 160 76 3
+touch 155 76 3
+touch 150 76 3
+touch 145 76 3
+touch 140 76 3
+touch 145 76 3
+touch 150 76 3
+touch 155 76 3
+touch 160 76 3
+touch 165 76 3
+touch 170 76 3
+touch 175 76 3
+touch 170 76 3
+touch 165 76 3
+touch 160 76 3
+touch 155 76 3
+touch 150 76 3
+touch 145 76 3
+touch 140 76 3
+touch 145 76 3
+touch 150 76 3
+touch 155 76 3
+touch 160 76 3
+touch 165 76 3
+touch 170 76 3
+touch 175 76 3
+touch 170 76 3
+touch 165 76 3
+touch 160 76 3
+touch 155 76 3
+touch 150 76 3
+touch 145 76 3
+touch 140 76 3
+touch 145 76 3
+touch 150 76 3
+touch 155 76 3
+touch 160 76 3
+touch 165 76 3
+touch 170 76 3
+touch 175 76 3
+touch 170 76 3
+touch 165 76 3
+touch 160 76 3
+touch 155 76 3
+touch 150 76 3
+touch 145 76 3
+advance 400
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+advance 600
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+press A 6
+advance 470
+touch 140 78 3
+touch 145 78 3
+touch 150 78 3
+touch 155 78 3
+touch 160 78 3
+touch 165 78 3
+touch 170 78 3
+touch 175 78 3
+touch 170 78 3
+touch 165 78 3
+touch 160 78 3
+touch 155 78 3
+touch 150 78 3
+touch 145 78 3
+touch 140 78 3
+touch 145 78 3
+touch 150 78 3
+touch 155 78 3
+touch 160 78 3
+touch 165 78 3
+touch 170 78 3
+touch 175 78 3
+touch 170 78 3
+touch 165 78 3
+touch 160 78 3
+touch 155 78 3
+touch 150 78 3
+touch 145 78 3
+touch 140 78 3
+touch 145 78 3
+touch 150 78 3
+touch 155 78 3
+touch 160 78 3
+touch 165 78 3
+touch 170 78 3
+touch 175 78 3
+touch 170 78 3
+touch 165 78 3
+touch 160 78 3
+touch 155 78 3
+touch 150 78 3
+touch 145 78 3
+touch 140 78 3
+touch 145 78 3
+touch 150 78 3
+touch 155 78 3
+touch 160 78 3
+touch 165 78 3
+touch 170 78 3
+touch 175 78 3
+touch 170 78 3
+touch 165 78 3
+touch 160 78 3
+touch 155 78 3
+touch 150 78 3
+touch 145 78 3
+touch 140 78 3
+touch 145 78 3
+touch 150 78 3
+touch 155 78 3
+touch 160 78 3
+touch 165 78 3
+touch 170 78 3
+touch 175 78 3
+touch 170 78 3
+touch 165 78 3
+touch 160 78 3
+touch 155 78 3
+touch 150 78 3
+touch 145 78 3
+touch 140 78 3
+touch 145 78 3
+touch 150 78 3
+touch 155 78 3
+touch 160 78 3
+touch 165 78 3
+touch 170 78 3
+touch 175 78 3
+touch 170 78 3
+touch 165 78 3
+touch 160 78 3
+touch 155 78 3
+touch 150 78 3
+touch 145 78 3
+touch 140 78 3
+touch 145 78 3
+touch 150 78 3
+touch 155 78 3
+touch 160 78 3
+touch 165 78 3
+touch 170 78 3
+touch 175 78 3
+touch 170 78 3
+touch 165 78 3
+touch 160 78 3
+touch 155 78 3
+touch 150 78 3
+touch 145 78 3
+touch 140 78 3
+touch 145 78 3
+touch 150 78 3
+touch 155 78 3
+touch 160 78 3
+touch 165 78 3
+touch 170 78 3
+touch 175 78 3
+touch 170 78 3
+touch 165 78 3
+touch 160 78 3
+touch 155 78 3
+touch 150 78 3
+touch 145 78 3
+touch 140 78 3
+touch 145 78 3
+touch 150 78 3
+touch 155 78 3
+touch 160 78 3
+touch 165 78 3
+touch 170 78 3
+touch 175 78 3
+touch 170 78 3
+touch 165 78 3
+touch 160 78 3
+touch 155 78 3
+touch 150 78 3
+touch 145 78 3
+touch 140 78 3
+touch 145 78 3
+touch 150 78 3
+touch 155 78 3
+touch 160 78 3
+touch 165 78 3
+touch 170 78 3
+touch 175 78 3
+touch 170 78 3
+touch 165 78 3
+touch 160 78 3
+touch 155 78 3
+touch 150 78 3
+touch 145 78 3
+touch 140 78 3
+touch 145 78 3
+touch 150 78 3
+touch 155 78 3
+touch 160 78 3
+touch 165 78 3
+touch 170 78 3
+touch 175 78 3
+touch 170 78 3
+touch 165 78 3
+touch 160 78 3
+touch 155 78 3
+touch 150 78 3
+touch 145 78 3
+touch 140 78 3
+touch 145 78 3
+touch 150 78 3
+touch 155 78 3
+touch 160 78 3
+touch 165 78 3
+touch 170 78 3
+touch 175 78 3
+touch 170 78 3
+touch 165 78 3
+touch 160 78 3
+touch 155 78 3
+touch 150 78 3
+touch 145 78 3
+touch 140 78 3
+touch 145 78 3
+touch 150 78 3
+touch 155 78 3
+touch 160 78 3
+touch 165 78 3
+touch 170 78 3
+touch 175 78 3
+touch 170 78 3
+touch 165 78 3
+touch 160 78 3
+touch 155 78 3
+touch 150 78 3
+touch 145 78 3
+touch 140 78 3
+touch 145 78 3
+touch 150 78 3
+touch 155 78 3
+touch 160 78 3
+touch 165 78 3
+touch 170 78 3
+touch 175 78 3
+touch 170 78 3
+touch 165 78 3
+touch 160 78 3
+touch 155 78 3
+touch 150 78 3
+touch 145 78 3
+touch 140 78 3
+touch 145 78 3
+touch 150 78 3
+touch 155 78 3
+touch 160 78 3
+touch 165 78 3
+touch 170 78 3
+touch 175 78 3
+touch 170 78 3
+touch 165 78 3
+touch 160 78 3
+touch 155 78 3
+touch 150 78 3
+touch 145 78 3
+touch 140 78 3
+touch 145 78 3
+touch 150 78 3
+touch 155 78 3
+touch 160 78 3
+touch 165 78 3
+touch 170 78 3
+touch 175 78 3
+touch 170 78 3
+touch 165 78 3
+touch 160 78 3
+touch 155 78 3
+touch 150 78 3
+touch 145 78 3
+advance 500
+shot
+press B 8
+advance 300
+shot
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+shot
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+touch 140 87 2
+touch 145 87 2
+touch 150 87 2
+touch 155 87 2
+touch 160 87 2
+touch 165 87 2
+touch 170 87 2
+touch 175 87 2
+touch 170 87 2
+touch 165 87 2
+touch 160 87 2
+touch 155 87 2
+touch 150 87 2
+touch 145 87 2
+advance 100
+shot
+touch 140 149 2
+touch 145 149 2
+touch 150 149 2
+touch 155 149 2
+touch 160 149 2
+touch 165 149 2
+touch 170 149 2
+touch 175 149 2
+touch 170 149 2
+touch 165 149 2
+touch 160 149 2
+touch 155 149 2
+touch 150 149 2
+touch 145 149 2
+touch 140 149 2
+touch 145 149 2
+touch 150 149 2
+touch 155 149 2
+touch 160 149 2
+touch 165 149 2
+touch 170 149 2
+touch 175 149 2
+touch 170 149 2
+touch 165 149 2
+touch 160 149 2
+touch 155 149 2
+touch 150 149 2
+touch 145 149 2
+touch 140 149 2
+touch 145 149 2
+touch 150 149 2
+touch 155 149 2
+touch 160 149 2
+touch 165 149 2
+touch 170 149 2
+touch 175 149 2
+touch 170 149 2
+touch 165 149 2
+touch 160 149 2
+touch 155 149 2
+touch 150 149 2
+touch 145 149 2
+touch 140 149 2
+touch 145 149 2
+touch 150 149 2
+touch 155 149 2
+touch 160 149 2
+touch 165 149 2
+touch 170 149 2
+touch 175 149 2
+touch 170 149 2
+touch 165 149 2
+touch 160 149 2
+touch 155 149 2
+touch 150 149 2
+touch 145 149 2
+touch 140 149 2
+touch 145 149 2
+touch 150 149 2
+touch 155 149 2
+touch 160 149 2
+touch 165 149 2
+touch 170 149 2
+touch 175 149 2
+touch 170 149 2
+touch 165 149 2
+touch 160 149 2
+touch 155 149 2
+touch 150 149 2
+touch 145 149 2
+touch 140 149 2
+touch 145 149 2
+touch 150 149 2
+touch 155 149 2
+touch 160 149 2
+touch 165 149 2
+touch 170 149 2
+touch 175 149 2
+touch 170 149 2
+touch 165 149 2
+touch 160 149 2
+touch 155 149 2
+touch 150 149 2
+touch 145 149 2
+touch 140 149 2
+touch 145 149 2
+touch 150 149 2
+touch 155 149 2
+touch 160 149 2
+touch 165 149 2
+touch 170 149 2
+touch 175 149 2
+touch 170 149 2
+touch 165 149 2
+touch 160 149 2
+touch 155 149 2
+touch 150 149 2
+touch 145 149 2
+touch 140 149 2
+touch 145 149 2
+touch 150 149 2
+touch 155 149 2
+touch 160 149 2
+touch 165 149 2
+touch 170 149 2
+touch 175 149 2
+touch 170 149 2
+touch 165 149 2
+touch 160 149 2
+touch 155 149 2
+touch 150 149 2
+touch 145 149 2
+touch 140 149 2
+touch 145 149 2
+touch 150 149 2
+touch 155 149 2
+touch 160 149 2
+touch 165 149 2
+touch 170 149 2
+touch 175 149 2
+touch 170 149 2
+touch 165 149 2
+touch 160 149 2
+touch 155 149 2
+touch 150 149 2
+touch 145 149 2
+touch 140 149 2
+touch 145 149 2
+touch 150 149 2
+touch 155 149 2
+touch 160 149 2
+touch 165 149 2
+touch 170 149 2
+touch 175 149 2
+touch 170 149 2
+touch 165 149 2
+touch 160 149 2
+touch 155 149 2
+touch 150 149 2
+touch 145 149 2
+touch 140 149 2
+touch 145 149 2
+touch 150 149 2
+touch 155 149 2
+touch 160 149 2
+touch 165 149 2
+touch 170 149 2
+touch 175 149 2
+touch 170 149 2
+touch 165 149 2
+touch 160 149 2
+touch 155 149 2
+touch 150 149 2
+touch 145 149 2
+touch 140 149 2
+touch 145 149 2
+touch 150 149 2
+touch 155 149 2
+touch 160 149 2
+touch 165 149 2
+touch 170 149 2
+touch 175 149 2
+touch 170 149 2
+touch 165 149 2
+touch 160 149 2
+touch 155 149 2
+touch 150 149 2
+touch 145 149 2
+touch 140 149 2
+touch 145 149 2
+touch 150 149 2
+touch 155 149 2
+touch 160 149 2
+touch 165 149 2
+touch 170 149 2
+touch 175 149 2
+touch 170 149 2
+touch 165 149 2
+touch 160 149 2
+touch 155 149 2
+touch 150 149 2
+touch 145 149 2
+touch 140 149 2
+touch 145 149 2
+touch 150 149 2
+touch 155 149 2
+touch 160 149 2
+touch 165 149 2
+touch 170 149 2
+touch 175 149 2
+touch 170 149 2
+touch 165 149 2
+touch 160 149 2
+touch 155 149 2
+touch 150 149 2
+touch 145 149 2
+touch 140 149 2
+touch 145 149 2
+touch 150 149 2
+touch 155 149 2
+touch 160 149 2
+touch 165 149 2
+touch 170 149 2
+touch 175 149 2
+touch 170 149 2
+touch 165 149 2
+touch 160 149 2
+touch 155 149 2
+touch 150 149 2
+touch 145 149 2
+touch 140 149 2
+touch 145 149 2
+touch 150 149 2
+touch 155 149 2
+touch 160 149 2
+touch 165 149 2
+touch 170 149 2
+touch 175 149 2
+touch 170 149 2
+touch 165 149 2
+touch 160 149 2
+touch 155 149 2
+touch 150 149 2
+touch 145 149 2
+shot
+advance 240
+shot
+press A 6
+advance 470
+shot
+press A 6
+advance 470
+shot
+press A 6
+advance 470
+shot
+press B 6
+advance 400
+shot
+press A 6
+advance 470
+shot
+press A 6
+advance 470
+shot
+press B 6
+advance 100
+touch 295 219 5
+advance 90
+shot
+advance 140
+shot
+press A 6
+advance 120
+shot
+press Y 6
+advance 100
+shot
+press A 6
+advance 250
+shot

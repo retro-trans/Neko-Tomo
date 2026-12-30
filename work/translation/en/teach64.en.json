@@ -1,0 +1,16 @@
+{
+  "4.1": "I don't.",
+  "24.1": "{rstr}",
+  "24.0": "{rept4b}",
+  "21": "You taught me {rept4b}\nlast time too, right?",
+  "4.0": "I like it.",
+  "7": "{rept00} likes {rstr}!",
+  "13": "{rept00} dislikes {rstr}!",
+  "30": "Got it! I'll remember\n{rstr}!",
+  "3": "{rstr} is food!\nLike it, {rept00}?",
+  "9": "{rept04} wants a taste too!",
+  "15": "{rept00} hates it?\n{rept04} will too!",
+  "23": "{rept00}, which meal\ndo you prefer?",
+  "27": "Okay! I'll remember\n{rept4b}!",
+  "34": "I'd love to eat {rstr} ♪"
+}

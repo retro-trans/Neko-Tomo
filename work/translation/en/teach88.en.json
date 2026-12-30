@@ -1,0 +1,20 @@
+{
+  "31": "Which do you like better,\n{rept00}?",
+  "32.1": "{rstr}",
+  "39": "I'll remember the name\n{rstr}!",
+  "43": "I'll remember the name\n{rstr}!",
+  "32.0": "{rept84}",
+  "29": "You taught me {rept84}\nlast time too, right?",
+  "3": "{rstr} is a vehicle!",
+  "5": "{rept00}, ever ridden\na {rstr}?",
+  "6.0": "Yes, I have",
+  "6.1": "Never",
+  "6.2": "Hardly ever",
+  "9": "{rept00}, you've been\non a {rstr}!",
+  "11": "Team {rept04} wants to\ncome along next time!",
+  "15": "{rept00}, you've never\nridden a {rstr}!",
+  "17": "First {rstr} ride?\nTake Team {rept04}!",
+  "21": "{rept00}, you rarely\nride a {rstr}!",
+  "23": "You know {rstr} anyway!\nWow, {rept00}!",
+  "35": "Okay! I'll remember\nthe name {rept84}!"
+}

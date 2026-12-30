@@ -1,0 +1,20 @@
+{
+  "9.0": "I'll tell you.",
+  "9.1": "Maybe later.",
+  "4": "{636f6c31553819ff}{rept00}, may I ask\nyou something?",
+  "5": "{636f6c31553819ff}When cats meet, we check\neach other's tails.",
+  "6": "{636f6c31553819ff}A cat's tail tells you\nhow they're feeling.",
+  "7": "{636f6c31553819ff}So I'd like to know...",
+  "8": "{636f6c31553819ff}{rept00}, what body part\ndo you notice first?",
+  "15": "{636f6c31553819ff}You notice their {rstr}!",
+  "16": "{636f6c31553819ff}{rstr}... Do you like\nthat, {rept00}?",
+  "17.0": "I do.",
+  "17.1": "Not especially.",
+  "22": "{636f6c31553819ff}Oh, I see. You like\n{dflt}.",
+  "23": "{636f6c31553819ff}You like it, so you look.\nI understand.",
+  "28": "{636f6c31553819ff}Oh, so you're not that\ninto {rstr}.",
+  "29": "{636f6c31553819ff}Yet it catches your eye.\nThat happens.",
+  "34": "{636f6c31553819ff}{rept00}, you notice\n{rstr}...",
+  "35": "{636f6c31553819ff}Now {rept04} is curious\nabout it too!",
+  "36": "{636f6c31553819ff}{rept54} for teaching me."
+}

@@ -1,0 +1,14 @@
+{
+  "22": "Event ended.",
+  "4": "Which test?",
+  "5.0": "Random",
+  "5.1": "Manual input",
+  "5.2": "Free input",
+  "8": "Random input\n{rept12}",
+  "9": "Check that the text matches.\n{rept12}",
+  "10": "Check that the text matches.\n{rept12}",
+  "13": "Manual string 1\n{rept12}[1]",
+  "14": "Input 2\n{rept12}[2]",
+  "15": "Input 3\n{rept12}[3]",
+  "18": "INPUT_CATE_TEXT registers\na friend's name."
+}

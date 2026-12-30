@@ -1,0 +1,16 @@
+{
+  "24.1": "{rstr}",
+  "24.0": "{rept49}",
+  "27": "Got it! I'll remember\nthe name {rept49}!",
+  "3": "Team {rstr}! Are you\non it, {rept00}?",
+  "4.0": "I'm on it",
+  "4.1": "I'm not",
+  "7": "Team {rstr}! You're\non it, {rept00}!",
+  "9": "I'd love to see you in\naction, {rept00}!",
+  "13": "{rept00}, you don't play\nfor {rstr}.",
+  "15": "I wonder what kind of team\n{rstr} is!",
+  "21": "I remember the team,\n{rept49}!",
+  "23": "{rept00}, which team\ndo you recommend?",
+  "30": "Okay! I'll remember\n{rstr}!",
+  "34": "I wanna join {rstr}!"
+}

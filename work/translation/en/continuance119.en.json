@@ -1,0 +1,22 @@
+{
+  "9.0": "{rept03}",
+  "12": "No, it wasn't.",
+  "4": "{rept00}, please listen.",
+  "6": "Out shopping at\n{rstr} today...",
+  "7": "I felt someone watching\nme the whole time!",
+  "8": "Guess who was watching me!",
+  "9.1": "A shop clerk.",
+  "9.2": "A mannequin.",
+  "9.3": "Your imagination.",
+  "13": "I wish it had been\n{rept03}, but...",
+  "17": "{rept04} thought it was\na shop clerk too.",
+  "18": "But it wasn't...",
+  "22": "How'd you know?!\n{rept00}, {repte2} sharp!",
+  "26": "No. I wish I'd been\nimagining it...",
+  "30": "I felt those eyes on me,\nso I turned around!",
+  "32": "Three mannequins were\nstaring at {rept04}!",
+  "33": "Wherever I ran, their\neyes followed me!",
+  "34": "I yelled, \"{reptae}!\"\nand ran outside...",
+  "35": "{rept00}, when you go\nto {rstr}...",
+  "36": "watch out for those\nthree mannequins..."
+}

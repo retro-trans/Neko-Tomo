@@ -1,0 +1,15 @@
+{
+  "18.0": "I'll tell you",
+  "18.1": "I won't tell",
+  "7": "{636f6c31553819ff}Hey, {rept00}, I've been\nwatching lots of TV.",
+  "8": "{636f6c31553819ff}{rept00}, what TV show\ndo you recommend?",
+  "14": "{636f6c31553819ff}{rept00}, what TV show\ndo you recommend?",
+  "24": "{636f6c31553819ff}Is {rstr} a drama\nor an anime?",
+  "26.0": "A drama!",
+  "26.1": "An anime!",
+  "30": "{636f6c31553819ff}In {rept85}, who do you\nlike, {rept00}?",
+  "34": "{636f6c31553819ff}{rept0e}? {rept03}\nwill check it out!",
+  "38": "{636f6c31553819ff}In {rept86}, who do you\nlike, {rept00}?",
+  "42": "{636f6c31553819ff}{rept0e}? I'll watch\nfor them in {rept86}!",
+  "45": "{636f6c31553819ff}After {rstr}, let's chat!\n{rept53}!"
+}

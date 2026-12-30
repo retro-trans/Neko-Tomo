@@ -1,0 +1,19 @@
+{
+  "6.0": "I'll tell you",
+  "6.1": "Hmm, let me think",
+  "9": "Which of these would you pick?",
+  "10.3": "I'll tell you after all",
+  "4": "{rept00}, could you\nteach me something?",
+  "5": "What should I say when\nI get home?",
+  "10.0": "I'm home!",
+  "10.1": "I'm back now",
+  "10.2": "I'm baaack!",
+  "23": "So I say \"{reptbc}\"!",
+  "24": "Last time I came home\nI didn't say anything...",
+  "26": "...and I startled {rept03}!",
+  "27": "From now on I'll say\n\"{reptbc}\"...",
+  "28": "...so I won't give {rept03}\na fright again.",
+  "12": "I'm home",
+  "15": "I'm back now",
+  "18": "I'm baaack"
+}

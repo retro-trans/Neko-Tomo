@@ -1,0 +1,14 @@
+{
+  "20.1": "{rstr}",
+  "26": "Oh, I see! I'll remember\nthe name {rstr}!",
+  "20.0": "{rept47}",
+  "23": "Got it! I'll remember\nthe name {rept47}!",
+  "3": "{rstr}! Do you work\nthere, {rept00}?",
+  "4.0": "I work there",
+  "4.1": "I don't work there",
+  "7": "You work at {rstr}?\nWow, {rept00}!",
+  "11": "You know {rstr}?\nWow, {rept00}!",
+  "17": "I remember the company,\n{rept47}!",
+  "19": "{rept00}, which company\ndo you recommend?",
+  "30": "I wanna visit {rstr}!\nBetter remember it!"
+}

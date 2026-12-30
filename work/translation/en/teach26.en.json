@@ -1,0 +1,19 @@
+{
+  "6.0": "Cool",
+  "6.1": "Cute",
+  "6.2": "Funny",
+  "32.1": "{rstr}",
+  "32.0": "{rept0f}",
+  "11": "I'll be sure to remember!",
+  "17": "I'll be sure to remember!",
+  "23": "I'll be sure to remember!",
+  "15": "{rstr} is a cute\ncharacter!",
+  "21": "{rstr} is a funny\ncharacter!",
+  "5": "{rstr}'s an animal?\nWhat kind of character?",
+  "9": "{rstr} is cool!",
+  "29": "You named an animal\ncharacter, {rept0f}.",
+  "31": "{rept00}, which do\nyou like best?",
+  "35": "Got it! I'll remember\n{rept0f} too!",
+  "38": "Okay! I'll remember\n{rstr} too!",
+  "42": "{rstr} and Team {rept04}\nwill be pals ♪"
+}
