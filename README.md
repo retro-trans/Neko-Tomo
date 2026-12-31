@@ -8,22 +8,30 @@ Help us proofread the kittens’ dialogue, test later episodes and check whether
 
 ## Play it
 
-**No patch has been published yet.** Local build 0.2.7 covers dialogue, choices, menus, graphics and credits. Japanese voices, songs, the original logo and some input codes remain. You can build the patch from your own game using the steps below.
+[Download Neko Tomo English v0.8.0](https://github.com/retro-trans/Neko-Tomo/releases/tag/v0.8.0). The patch covers dialogue, choices, menus, graphics and credits. Japanese voices, songs, the original logo and some input codes remain.
 
 ### Apply
 
-| Source | Local build output |
-| --- | --- |
-| Japanese Rev 1 cartridge dump, 536,870,912 bytes, `.3ds` | `work/output/NekoTomo-0.2.7.zip` |
+In [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), choose **Automatic**, refresh the catalog and select your own clean, decrypted cartridge dump. Choose **Latest** and a new output file ending in `.cci`, then click **Patch**.
+
+| Platform | Input | Patch |
+| --- | --- | --- |
+| 3DS | Japan Rev 1, CTR-P-BNFJ, decrypted `.3ds` | [NekoTomo-English-v0.8.0.xdelta](https://github.com/retro-trans/Neko-Tomo/releases/download/v0.8.0/NekoTomo-English-v0.8.0.xdelta) |
+
+For manual patching use xdelta3 with your source filename.
+
+```text
+xdelta3 -d -s Japan.3ds NekoTomo-English-v0.8.0.xdelta NekoTomo-English-v0.8.0.cci
+```
+
+Both images are 536,870,912 bytes.
 
 | File | SHA-256 |
 | --- | --- |
 | Original dump | `aeb4d2a64cd784dc874821ead2afa3e725ca3b429e60a0c525f8123b90fadd38` |
-| Tested ZIP | `fc737ae71af2950885137a5a432fa84da2f919f0a20b24dc7f7f98fd6bcebe33` |
+| Patched CCI | `037ea545c5946a245e368bb3708fd46b10d36d318baa421ac96bccab818cf08f` |
 
-1. Back up your save and use a separate Azahar test profile.
-2. Extract the ZIP into that profile’s `load/mods/` directory. Check that `00040000001D0B00/romfs/` and `00040000001D0B00/exefs/code.ips` are together under it.
-3. Boot your unmodified game. Look for an English notice before the title screen. To disable the patch, move the title-ID folder outside `load/mods/`.
+Back up your save, disable any earlier Neko Tomo mod and open the patched CCI directly in Azahar. Keep the original game. The rebuilt image is intended for emulation and is unsigned for stock hardware.
 
 Old saves retain learned words. If a greeting repeats on an earlier English save, read the [save compatibility notes](docs/README.md) before trying the copy-only tool. Start fresh to use all corrected defaults.
 
@@ -51,6 +59,7 @@ py -3.11 -X utf8 tools/neko.py --write
 py -3.11 -X utf8 tools/audit.py
 py -3.11 -X utf8 tools/strip_jp.py --write
 py -3.11 -X utf8 tools/check_package.py
+py -3.11 -X utf8 tools/build_cci.py
 ```
 
 Preparation creates missing working copies without replacing edits. Only commit the exported `*.en.json` translation files. Changed entries need a new accuracy review, editorial review and proofreading pass before the package check will pass.
@@ -90,4 +99,4 @@ Supply your own copy of the game. Forks, fixes and further translations are welc
 
 All **57,076** tracked entries passed the recorded accuracy, editorial and proofreading checks. These counts include AI-assisted review. There is no separate human proofreading tally.
 
-Testing reached Family Level 3, feeding both cats and completing the first three Cat Chat topics. Build 0.2.7 passed three cooking replays, including two sequences that had stalled. The cause remains unknown. Later episodes, locked menus and real hardware still need testing. See the [playtest results](docs/playtest.md) and [changelog](docs/CHANGELOG.md).
+Testing reached Family Level 3, feeding both cats and completing the first three Cat Chat topics. The 0.8.0 image reached the post-meal dialogue in Azahar. Build 0.2.7 passed three cooking replays, including two sequences that had stalled. The cause remains unknown. Later episodes, locked menus and real hardware still need testing. See the [playtest results](docs/playtest.md) and [changelog](docs/CHANGELOG.md).

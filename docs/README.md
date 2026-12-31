@@ -1,15 +1,17 @@
-# Neko Tomo English 0.2.7
+# Neko Tomo English 0.8.0
 
-This local build includes the English startup notice, shorter Album titles, revised Phone labels, a cooking load workaround and shorter default words for new saves and consistent recognition replies. The audit covers 57,076 entries, including 596 graphics. The editorial counts below describe the earlier 0.2.0 review. See the [playtest report](playtest.md) for tested routes and remaining limitations.
+The first public build includes the English startup notice, shorter Album titles, revised Phone labels, a cooking load workaround and shorter default words for new saves and consistent recognition replies. The audit covers 57,076 entries, including 596 graphics. The editorial counts below describe the earlier 0.2.0 review. See the [playtest report](playtest.md) for tested routes and remaining limitations.
 
 **Existing English saves.** Earlier versions could store a default word without a terminator. This can show up as a repeated greeting. Installing the ZIP leaves existing saves alone. For isolated Azahar test profiles only, tools/copy_legacy_save.py accepts the path to a Rev 1 save_00.dat and a new output filename. It writes a separate file, refuses overwrites and replaces only matching old default field pairs with zero padding in the expected positions. Keep the original, use a duplicate profile and pair the copy with its corresponding system save and metadata. The helper cannot distinguish a custom entry identical to an old default. It has no hardware validation.
 
-Local test build for the Japanese 3DS Rev 1 cartridge (CTR-P-BNFJ, 00040000001D0B00). No other edition, update or DLC has been verified. The 536870912-byte input has SHA-256
+Supported input for the Japanese 3DS Rev 1 cartridge (CTR-P-BNFJ, 00040000001D0B00). No other edition, update or DLC has been verified. The 536870912-byte input has SHA-256
 `aeb4d2a64cd784dc874821ead2afa3e725ca3b429e60a0c525f8123b90fadd38`.
 
 ## Use
 
-The zip in work/output contains one title-ID directory. Extract that folder into a clean Azahar profile under `load/mods`. Keep both `romfs` and `exefs/code.ips` together. Boot the unmodified game. The game keeps its Japanese logo and displays an English tagline. Press A twice to start a new game. The first English line is “Mew... Mew...” after the intro. For the petting tutorial, rub gently across the forehead on the lower screen. To disable the patch, move the test mod directory out of that profile. Use a separate profile for testing.
+For the public xdelta patch see [Apply](../README.md#apply). To recreate the target image, run `py -3.11 tools/build_cci.py` after building the local ZIP. The builder reuses original compression groups where possible, applies the IPS changes, repacks RomFS and rebuilds the integrity tables. Other partitions are relocated intact. Modified headers invalidate retail signatures. Use this image only with an emulator.
+
+For local overlay tests only, the ZIP in work/output contains one title-ID directory. Extract that folder into a clean Azahar profile under `load/mods`. Keep both `romfs` and `exefs/code.ips` together. Boot the unmodified game. The game keeps its Japanese logo and displays an English tagline. Press A twice to start a new game. The first English line is “Mew... Mew...” after the intro. For the petting tutorial, rub gently across the forehead on the lower screen. To disable the patch, move the test mod directory out of that profile. Use a separate profile for testing.
 
 ## Reproduce in PowerShell
 
@@ -45,7 +47,7 @@ See [sections.csv](sections.csv) for the latest rebuild totals by story and acti
 
 The original Japanese logo, credited personal names, some company names, brand marks, Japanese handwriting exercises and input codes are intentional. Voice, synthesis dictionaries, songs and sound streams are unchanged. The archive contains no separate movie files in the extracted manifest. Scenes under script/movie have English text. The opening and ending music and any speech without corresponding text have no new captions. Previously learned words can remain Japanese in existing saves.
 
-The 293 records in missionTable.bin describe a different game's Sumikko expeditions and the ruby.bin reading dictionary includes unrelated battle vocabulary. Neither was identified as Neko Tomo player dialogue. Both remain unchanged, along with event-editor controls, lookup keys, voice cues and internal parameter descriptions. Unverified surfaces include runtime word combinations, the credits scroll, incidental text on 3D models, alternate paths and minigames. No real hardware test or public release.
+The 293 records in missionTable.bin describe a different game's Sumikko expeditions and the ruby.bin reading dictionary includes unrelated battle vocabulary. Neither was identified as Neko Tomo player dialogue. Both remain unchanged, along with event-editor controls, lookup keys, voice cues and internal parameter descriptions. Unverified surfaces include runtime word combinations, the credits scroll, incidental text on 3D models, alternate paths and minigames. No real hardware test.
 
 ## Table handling
 

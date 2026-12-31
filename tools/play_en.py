@@ -14,7 +14,7 @@ s = play.Session(
         timeout=240,
     )
 )
-with zipfile.ZipFile("work/output/NekoTomo-0.2.7.zip") as z:
+with zipfile.ZipFile("work/output/NekoTomo-0.8.0.zip") as z:
     z.extractall(s.home / "load/mods")
 if len(sys.argv) > 2:
     import shutil

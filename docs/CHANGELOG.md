@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.0 • First public release
+
+- Packaged the reviewed 0.2.7 English text and UI as a full xdelta from the Japanese Rev 1 3DS cartridge dump. The output is a standalone CCI for Azahar. No earlier public patch or DLC is required.
+- Verified all 8,733 RomFS files, the modified executable and the three other partitions. Checked the opening, Family Level 3, Kitty Rice and post-meal dialogue in muted headless Azahar. Real hardware and later episodes remain untested.
+- Target SHA-256 `037ea545c5946a245e368bb3708fd46b10d36d318baa421ac96bccab818cf08f`. See the [release](https://github.com/retro-trans/Neko-Tomo/releases/tag/v0.8.0) for the manifest and checksums.
+
 ## 0.2.7 • Local playtest
 
 - Standardized the remaining 120 matching recognition replies on “I remember!” and retained the saved-word limit. Both previously stalled routes reached serving and an ordinary save replay continued through the post-meal dialogue. Verified the Phone, Album, notice and repaired greeting again. The exact reason cooking loads differently across table layouts and input timings remains unknown.

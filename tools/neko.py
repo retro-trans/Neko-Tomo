@@ -3,7 +3,7 @@ import struct, re, json, hashlib, zipfile, sys, collections
 
 root = Path("work/source")
 en = Path("work/translation/en")
-out = Path("work/output/NekoTomo-0.2.7.zip")
+out = Path("work/output/NekoTomo-0.8.0.zip")
 title = "00040000001D0B00/romfs/"
 enc = "utf-16le"
 
